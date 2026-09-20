@@ -239,19 +239,62 @@ The digital experience is the main storytelling interface. Users can listen to a
 
 ---
 
-## 9. Limitations and Future Work
+## 9. Future Development and Implementation Plan
 
-The project timeline limited the level of detail possible in the physical prototype. The user testing also focused primarily on an early digital prototype, so the findings may not fully represent behaviour around a real installation in a campus environment.
+The next stage of ECHO is to develop a **fully working physical installation** rather than keeping the interaction at the low-fidelity or Wizard-of-Oz level. The final installation will combine a book-inspired physical structure, an interactive touchscreen, proximity detection, automatic lighting and a controlled opening mechanism to make the experience feel discoverable and welcoming.
 
-Further testing should investigate:
+The installation will be designed to respond when a person approaches. A proximity sensor will detect someone entering the interaction area, which will trigger a subtle lighting sequence and automatically open the book-like structure. This activation is intended to communicate that ECHO is interactive without requiring students to press a button or already understand what the installation does. Once the structure opens, the touchscreen will become the primary interface for listening, watching, reading, responding and leaving an Echo.
+
+### Planned Arduino and electronic components
+
+The following components will support the physical interaction system:
+
+- **Arduino-compatible microcontroller or ESP32:** Controls the sensors, lighting and opening mechanism, and communicates with the touchscreen system where required.
+- **Proximity sensor:** A PIR motion sensor or, preferably, a time-of-flight distance sensor to detect when a person approaches the installation.
+- **Servo motor or geared motor with a suitable driver:** Opens and closes the book-like physical panels. A servo can be used for an early prototype, while a stronger geared motor or linear actuator may be selected for a full-scale installation.
+- **Limit switches or position sensors:** Detect when the structure is fully open or closed and help prevent the motor from continuing to move beyond its safe position.
+- **Addressable LED strip or LED ring:** Provides a subtle glow when a person approaches and indicates that the installation is ready to interact with.
+- **MOSFET or LED driver module:** Controls the lighting safely when the selected LEDs require more current than the microcontroller can provide directly.
+- **External power supply and voltage regulator:** Supplies stable power to the microcontroller, LEDs and motor system. The motor and lighting power requirements will be calculated before construction.
+- **Touchscreen tablet or display:** Provides the digital ECHO interface. The screen will support touch interaction and will launch or display the digital prototype experience.
+- **Push button or emergency stop control:** Provides a manual override for testing, maintenance and safe shutdown if needed.
+- **Wiring, connectors, breadboard or prototyping board and enclosure mounts:** Supports the initial circuit build and the later integration of components into the physical structure.
+
+### Planned build process
+
+1. **Refine the physical design:** Finalise the dimensions, viewing angle, hinge placement, screen position and opening range of the book-inspired installation.
+2. **Build the structural frame:** Construct a stronger prototype using plywood, foam board, laser-cut components or another suitable material. Include secure mounting for the touchscreen, motor, LEDs and electronics.
+3. **Prototype the proximity interaction:** Connect the proximity sensor to the microcontroller and test different detection distances so that the installation activates only when someone is close enough to engage.
+4. **Add the lighting response:** Program a subtle light-up sequence that communicates presence and invites interaction without being distracting in the campus environment.
+5. **Develop the automatic opening mechanism:** Connect the servo, geared motor or linear actuator. Program the structure to open when proximity is detected and close only when the interaction has ended or the system is reset.
+6. **Add position and safety controls:** Use limit switches or position sensors to identify the open and closed states. Test the mechanism slowly and include a manual override to reduce the risk of trapping fingers, over-rotation or motor strain.
+7. **Integrate the touchscreen:** Mount the touchscreen securely and connect it to the ECHO digital experience. The screen will begin at the landing page and allow users to touch through the Listen & Discover and Share Something pathways.
+8. **Connect the physical and digital states:** Coordinate the lighting, opening movement and screen states. For example, approaching the installation triggers the lights and opening sequence, while the screen displays the ECHO welcome screen once the installation is ready.
+9. **Test the complete interaction loop:** Test approach detection, lighting, opening, touchscreen interaction, audio playback, story selection, contribution and reset behaviour as one continuous experience.
+10. **Conduct campus-based evaluation:** Test the working installation in a suitable campus setting to evaluate visibility, accessibility, comfort, interaction distance, sound levels, privacy and whether the activation encourages voluntary engagement.
+11. **Refine for deployment:** Improve the enclosure, weather protection, cable management, component security, maintenance access and reliability before considering a more permanent installation.
+
+### Intended automatic interaction sequence
+
+The planned experience will follow this sequence:
+
+**Approach → Detect → Light up → Open → Touchscreen welcome → Explore an Echo → Respond or leave an Echo → End interaction → Reset**
+
+The system should remain inactive when no one is nearby, use a subtle visual cue when someone approaches, open smoothly, and return to its resting state after the interaction. The touchscreen will remain the main storytelling interface, while the physical movement and lighting will make the installation visible, responsive and inviting.
+
+### Further testing and refinement
+
+The working installation will be evaluated through additional testing focused on:
 
 - Interaction in real campus locations.
-- Accessibility and physical comfort.
-- Story length and content format.
+- Accessibility, reach, viewing angle and physical comfort.
+- Appropriate proximity detection distance and activation timing.
+- Safe, smooth and reliable opening and closing movement.
+- Lighting brightness and whether the activation is noticeable without disrupting the surrounding space.
+- Story length, audio volume, subtitles and content format.
 - Privacy, consent and moderation of contributed stories.
-- Whether the installation attracts attention without disrupting the surrounding space.
 - Whether students return to the experience and contribute over time.
-- How the experience can represent different voices respectfully and accurately.
+- How the installation can represent different voices respectfully and accurately.
 
 ---
 

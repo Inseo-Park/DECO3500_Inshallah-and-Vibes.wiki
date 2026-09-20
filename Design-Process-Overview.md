@@ -11,6 +11,8 @@ Our design goal was to create an experience that fits naturally into students’
 
 ## Project Links
 
+> **Image note:** Images are loaded directly from the individual image files in the `Week 9 Stand Up` folder of the GitHub repository.
+
 - [Poster and promotional material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_Weeks6-8_Iterations_preview.pdf)
 - [Digital prototype — ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_1.zip)
 - [GitHub repository](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes)
@@ -61,7 +63,7 @@ Instead of developing a conventional historical display, we explored a place-bas
 
 The concept of an “Echo” creates an asynchronous social connection: one person leaves something behind, and another person encounters it at a later time.
 
-![ECHO physical concept](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/raw/refs/heads/main/Week%209%20Stand%20Up/ECHO_Wiki_Assets/04_physical_concept.png)
+![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/04_physical_concept.png)
 
 *Figure 1. Concept visualisation of the ECHO installation in a campus lakeside setting. This image represents the proposed direction rather than a completed installation.*
 
@@ -98,7 +100,7 @@ The scavenger hunt used QR codes and physical movement around campus. Participan
 
 Story Pods proposed a quiet, semi-private listening and sharing space. Participants responded positively to the idea of discovering something left by another student and found audio combined with visuals engaging. However, a large enclosed structure could feel intimidating, leading to the decision to explore a smaller and more understated form.
 
-![Design decisions from research](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/raw/refs/heads/main/Week%209%20Stand%20Up/ECHO_Wiki_Assets/02_design_decisions.png)
+![Design decisions from research](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/02_design_decisions.png)
 
 *Figure 2. Summary of themes, evidence, insights and design decisions derived from student feedback.*
 
@@ -160,11 +162,11 @@ The physical form influenced comfort. A smaller, understated installation appear
 
 Location-based storytelling remained important. Connecting stories to specific campus spaces made the information feel more relevant and helped link historical content to students’ existing experiences.
 
-![User testing in a campus setting](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/raw/refs/heads/main/Week%209%20Stand%20Up/ECHO_Wiki_Assets/05_user_testing_01.jpeg)
+![User testing in a campus setting](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/05_user_testing_01.jpeg)
 
 *Figure 3. User evaluation of the ECHO prototype in an outdoor campus setting.*
 
-![Additional user testing](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/raw/refs/heads/main/Week%209%20Stand%20Up/ECHO_Wiki_Assets/06_user_testing_02.jpeg)
+![Additional user testing](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/06_user_testing_02.jpeg)
 
 *Figure 4. Students interacting with the prototype and discussing the experience.*
 
@@ -186,7 +188,7 @@ The design therefore moved towards:
 - Visibility of the surrounding environment.
 - A form that invites participation without forcing it.
 
-![Updated physical design direction](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/raw/refs/heads/main/Week%209%20Stand%20Up/ECHO_Wiki_Assets/03_design_direction.png)
+![Updated physical design direction](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/03_design_direction.png)
 
 *Figure 5. Updated design direction showing the relationship between place, content, time and physical comfort.*
 
@@ -221,7 +223,7 @@ The physical form is still a concept direction rather than a fully engineered pr
 
 The digital experience is the main storytelling interface. Users can listen to a story, watch a visual story, read supporting information, choose a story category, respond to an Echo and leave a memory, fact, question or moment for another user.
 
-![Prototype and installation relationship](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/raw/refs/heads/main/Week%209%20Stand%20Up/ECHO_Wiki_Assets/04_physical_concept.png)
+![Prototype and installation relationship](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/04_physical_concept.png)
 
 *Figure 6. Proposed relationship between the physical installation and the digital storytelling experience.*
 

@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>ECHO — Design Process Overview</h1><blockquote><p><strong>ECHO:</strong> Discover a story. Leave something behind.</p></blockquote><h2>1. Project Overview</h2><p>ECHO is an interactive storytelling experience that connects students with UQ's history, campus spaces and student experiences.</p><p>Students can discover stories through audio, video or text, and leave their own memories, facts or moments for others to explore.</p><p>Our goal was to create an experience that fits naturally into students' existing routines rather than requiring them to attend a separate activity.</p><p><strong>Project links</strong></p><ul><li><p><a href="https://chatgpt.com/c/INSERT_LINK">Poster and promotional material</a></p></li><li><p><a href="https://chatgpt.com/c/INSERT_LINK">Digital prototype</a></p></li><li><p><a href="https://chatgpt.com/c/INSERT_LINK">GitHub repository</a></p></li></ul><hr><h2>2. Design Process Timeline</h2>
+<!--StartFragment--><html><head></head><body><h1>ECHO — Design Process Overview</h1><blockquote><p><strong>ECHO:</strong> Discover a story. Leave something behind.</p></blockquote><h2>1. Project Overview</h2><p>ECHO is an interactive storytelling experience that connects students with UQ's history, campus spaces and student experiences.</p><p>Students can discover stories through audio, video or text, and leave their own memories, facts or moments for others to explore.</p><p>Our goal was to create an experience that fits naturally into students' existing routines rather than requiring them to attend a separate activity.
 Week | Focus | Outcome
 -- | -- | --
 Week 6 | Idea generation and testing | Four concepts explored
@@ -24,13 +24,11 @@ Our goal was to create an experience that fits naturally into students' existing
 
 **Project links**
 
-- [Poster and Promotional Material](https://github.com/lnseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/Week%209%20Stand%20Up)
+- [Poster and Promotional Material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/Week%209%20Stand%20Up)
 
-- [Digital Prototype — ECHO](https://github.com/lnseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_1.zip)
+- [Digital Prototype — ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_1.zip)
 
-- [GitHub Repository](https://github.com/lnseo-Park/DECO3500_Inshallah-and-Vibes)
-
-- [Week 9 Stand-up Documentation](https://github.com/lnseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/Week%209%20Stand%20Up)
+- [GitHub Repository](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes)
 ---
 
 ## 2. Design Process Timeline

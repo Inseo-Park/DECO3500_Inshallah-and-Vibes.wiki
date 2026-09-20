@@ -24,10 +24,13 @@ Our goal was to create an experience that fits naturally into students' existing
 
 **Project links**
 
-* [[Poster and promotional material](https://chatgpt.com/c/INSERT_LINK)](INSERT_LINK)
-* [[Digital prototype]Week 9 Stand Up/ECHO_1.zip
-* [[GitHub repository]Week 9 Stand Up
+- [Poster and Promotional Material](https://github.com/lnseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/Week%209%20Stand%20Up)
 
+- [Digital Prototype — ECHO](https://github.com/lnseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_1.zip)
+
+- [GitHub Repository](https://github.com/lnseo-Park/DECO3500_Inshallah-and-Vibes)
+
+- [Week 9 Stand-up Documentation](https://github.com/lnseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/Week%209%20Stand%20Up)
 ---
 
 ## 2. Design Process Timeline

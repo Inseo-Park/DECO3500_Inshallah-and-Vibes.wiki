@@ -14,7 +14,7 @@ Our design goal was to create an experience that fits naturally into students’
 > **Image note:** Images are loaded directly from the individual image files in the `Week 9 Stand Up` folder of the GitHub repository.
 
 - [Poster and promotional material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_Weeks6-8_Iterations.pdf)
-- [Digital prototype — ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_1.zip)
+- [Digital prototype — ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_5.zip)
 - [GitHub repository](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes)
 - [Week 9 stand-up documentation](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/Week%209%20Stand%20Up)
 - [User research and interview findings](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/echo-sessions%20(2).csv)
@@ -27,7 +27,7 @@ Our design goal was to create an experience that fits naturally into students’
 
 ### Downloading the digital prototype
 
-1. Open the [ECHO prototype ZIP file](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_1.zip).
+1. Open the [ECHO prototype ZIP file](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Week%209%20Stand%20Up/ECHO_5.zip).
 2. Select **Download raw** or download the ZIP file from GitHub.
 3. Extract the ZIP file on your computer.
 4. Open the extracted folder.

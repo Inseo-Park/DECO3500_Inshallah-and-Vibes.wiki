@@ -63,9 +63,9 @@ Instead of developing a conventional historical display, we explored a place-bas
 
 The concept of an “Echo” creates an asynchronous social connection: one person leaves something behind, and another person encounters it at a later time.
 
-![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/04_physical_concept.png)
+![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/Screenshot%202026-09-20%20125346.png)
 
-*Figure 1. Concept visualisation of the ECHO installation in a campus lakeside setting. This image represents the proposed direction rather than a completed installation.*
+*Figure 1. Early ECHO concept visualisation showing the proposed interaction direction and campus setting.*
 
 ---
 
@@ -188,9 +188,9 @@ The design therefore moved towards:
 - Visibility of the surrounding environment.
 - A form that invites participation without forcing it.
 
-![Updated physical design direction](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/03_design_direction.png)
+![Updated physical design direction](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/Screenshot%202026-09-20%20130013.png)
 
-*Figure 5. Updated design direction showing the relationship between place, content, time and physical comfort.*
+*Figure 5. Updated ECHO design direction following testing and iteration.*
 
 ### Digital experience
 
@@ -219,13 +219,23 @@ The physical installation is intended for familiar campus spaces such as seating
 
 The physical form is still a concept direction rather than a fully engineered product. Due to the short project timeline, low-fidelity materials and Wizard-of-Oz interactions were prioritised.
 
+The team also produced a low-fidelity physical prototype using cardboard and a tablet. This prototype was used to explore the scale, screen placement, viewing angle and relationship between the physical enclosure and the digital interface.
+
+![Physical prototype front view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/WhatsApp%20Image%202026-09-18%20at%2016.10.22.jpeg)
+
+*Figure 7. Low-fidelity physical prototype showing the tablet integrated into a cardboard enclosure.*
+
+![Physical prototype side view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/WhatsApp%20Image%202026-09-18%20at%2016.10.21.jpeg)
+
+*Figure 8. Side view of the physical prototype showing its structure, viewing angle and support.*
+
 ### Digital experience
 
 The digital experience is the main storytelling interface. Users can listen to a story, watch a visual story, read supporting information, choose a story category, respond to an Echo and leave a memory, fact, question or moment for another user.
 
-![Prototype and installation relationship](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/04_physical_concept.png)
+![Prototype and installation relationship](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/ChatGPT%20Image%20Sep%2015%2C%202026%2C%2010_05_30%20PM.png)
 
-*Figure 6. Proposed relationship between the physical installation and the digital storytelling experience.*
+*Figure 9. Current concept direction for the ECHO installation and its digital storytelling interface.*
 
 ---
 
@@ -248,13 +258,6 @@ Further testing should investigate:
 ## 10. Team Contributions
 
 The project was developed collaboratively by all four team members. Team members contributed to idea generation, research discussions, concept comparison, prototyping, user testing, analysis and iteration.
-
-**Before submission, replace this section with the specific names and responsibilities of each team member**, for example:
-
-- **Name:** Research, interviews and thematic analysis.
-- **Name:** Concept development and physical installation.
-- **Name:** Digital prototype and interaction flow.
-- **Name:** Visual design, testing documentation and presentation.
 
 ---
 

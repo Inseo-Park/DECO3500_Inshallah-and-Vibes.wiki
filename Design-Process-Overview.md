@@ -302,6 +302,9 @@ The working installation will be evaluated through additional testing focused on
 
 The project was developed collaboratively by all four team members. Team members contributed to idea generation, research discussions, concept comparison, prototyping, user testing, analysis and iteration.
 
+Itisha Srivastava
+I contributed to the development of ECHO throughout the design process, beginning with the initial pod/ear concept to listen and share stories that happened in UQ and participating in the analysis of the four proposed ideas before the team selected ECHO as our final concept. I helped develop the concept further by creating the storyboard, designing the digital prototype, and contributing to the planning of the user experience and interaction flow. I was involved in conducting user testing and analysing the findings from all four participants to identify key insights and areas for improvement. I also contributed to the design and construction of the physical cardboard installation alongside my teammates, helping translate the digital concept into a tangible interactive experience. Additionally, I contributed to documenting our design decisions, evaluation findings, and plans for the physical installation and hardware implementation in the project Wiki.
+
 ---
 
 ## 11. Final Reflection

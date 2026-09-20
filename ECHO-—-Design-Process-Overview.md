@@ -25,8 +25,8 @@ Our goal was to create an experience that fits naturally into students' existing
 **Project links**
 
 * [[Poster and promotional material](https://chatgpt.com/c/INSERT_LINK)](INSERT_LINK)
-* [[Digital prototype](https://chatgpt.com/c/INSERT_LINK)](INSERT_LINK)
-* [[GitHub repository](https://chatgpt.com/c/INSERT_LINK)](INSERT_LINK)
+* [[Digital prototype]Week 9 Stand Up/ECHO_1.zip
+* [[GitHub repository]Week 9 Stand Up
 
 ---
 

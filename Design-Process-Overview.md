@@ -313,6 +313,28 @@ I contributed to the user research, ideation, interaction design, prototyping, a
 
 ---
 
+## Additional User Testing 2 — Physical Prototype and Wizard-of-Oz Evaluation
+
+A second round of testing was conducted using the low-fidelity cardboard ECHO prototype, a printed book cover and a tablet to simulate the intended interaction. The Wizard-of-Oz approach allowed us to evaluate the physical form, screen placement, viewing angle and how users approached the book-inspired installation before implementing the complete hardware system.
+
+The testing helped us examine whether the physical object communicated its purpose and whether users could understand the relationship between the physical book and the digital storytelling interface. It also supported the direction of ECHO as an approachable, place-based experience where students can listen to stories, discover contributions from others and leave an Echo of their own.
+
+The prototype was tested as an early representation of the final installation rather than a fully functional automated system. The findings will inform future refinement of the physical structure, accessibility, interaction distance and planned hardware components.
+
+![User interacting with the ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/Screenshot%202026-09-22%20044309.png)
+
+*Figure 10. User interacting with the ECHO Wizard-of-Oz prototype in an outdoor campus setting.*
+
+![Open ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/WhatsApp%20Image%202026-09-22%20at%2004.35.02.jpeg)
+
+*Figure 11. Open ECHO prototype showing the printed book cover, tablet interface and physical structure.*
+
+![Closed ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/WhatsApp%20Image%202026-09-22%20at%2004.35.02%20%281%29.jpeg)
+
+*Figure 12. Closed ECHO prototype showing the book-inspired exterior and physical form.*
+
+---
+
 ## 11. Final Reflection
 
 ECHO developed through an iterative process of exploring concepts, testing assumptions and responding to student feedback. The project moved away from large, competitive or highly structured activities and towards a flexible experience that students can discover during existing moments of downtime.

@@ -13,11 +13,11 @@ Our design goal was to create an experience that fits naturally into students’
 
 > **Image note:** Images are loaded directly from the individual image files in the `Week 9 Stand Up` folder of the GitHub repository.
 
-- [Poster and promotional material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Design%20Project/Week%209%20Stand%20Up/ECHO_Weeks6-8_Iterations_1.pdf)
-- [Digital prototype — ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Design%20Project/Week%209%20Stand%20Up/ECHO_7.zip)
+- [Poster and promotional material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/exhibition)
+- [Digital prototype — ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype)
 - [GitHub repository](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes)
-- [Week 9 stand-up documentation](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/Design%20Project/Week%209%20Stand%20Up)
-- [User research and interview findings](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Design%20Project/Week%209%20Stand%20Up/ECHO_User_Interview_Quotes.md)
+- [Week 9 stand-up documentation](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/process/week-09)
+- [User research and interview findings](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/evaluation/social-garden-feedback.md)
 
 > **Prototype note:** The digital prototype is an early proof of concept. It is not a fully deployed product and some interactions are demonstrated through prototype screens or Wizard-of-Oz facilitation.
 
@@ -27,7 +27,7 @@ Our design goal was to create an experience that fits naturally into students’
 
 ### Downloading the digital prototype
 
-1. Open the [ECHO prototype ZIP file](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/Design%20Project/Week%209%20Stand%20Up/ECHO_7.zip).
+1. Open the [ECHO prototype ZIP file](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/archive/prototypes).
 2. Select **Download raw** or download the ZIP file from GitHub.
 3. Extract the ZIP file on your computer.
 4. Open the extracted folder.
@@ -63,9 +63,9 @@ Instead of developing a conventional historical display, we explored a place-bas
 
 The concept of an “Echo” creates an asynchronous social connection: one person leaves something behind, and another person encounters it at a later time.
 
-![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/Screenshot%202026-09-20%20125346.png)
+![ECHO physical concept](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/screenshot-2026-09-20-125346.png)
 
-*Figure 1. Early ECHO concept visualisation showing the proposed interaction direction and campus setting.*
+*Figure 1. Early ECHO concept visualization showing the proposed interaction direction and campus setting.*
 
 ---
 
@@ -100,7 +100,7 @@ The scavenger hunt used QR codes and physical movement around campus. Participan
 
 Story Pods proposed a quiet, semi-private listening and sharing space. Participants responded positively to the idea of discovering something left by another student and found audio combined with visuals engaging. However, a large enclosed structure could feel intimidating, leading to the decision to explore a smaller and more understated form.
 
-![Design decisions from research](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/02_design_decisions.png)
+![Design decisions from research](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/02-design-decisions.png)
 
 *Figure 2. Summary of themes, evidence, insights and design decisions derived from student feedback.*
 
@@ -162,11 +162,11 @@ The physical form influenced comfort. A smaller, understated installation appear
 
 Location-based storytelling remained important. Connecting stories to specific campus spaces made the information feel more relevant and helped link historical content to students’ existing experiences.
 
-![User testing in a campus setting](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/05_user_testing_01.jpeg)
+![User testing in a campus setting](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/user-testing-1.jpeg)
 
 *Figure 3. User evaluation of the ECHO prototype in an outdoor campus setting.*
 
-![Additional user testing](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/06_user_testing_02.jpeg)
+![Additional user testing](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/user-testing-4.jpeg)
 
 *Figure 4. Students interacting with the prototype and discussing the experience.*
 
@@ -188,7 +188,7 @@ The design therefore moved towards:
 - Visibility of the surrounding environment.
 - A form that invites participation without forcing it.
 
-![Updated physical design direction](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/Screenshot%202026-09-20%20130013.png)
+![Updated physical design direction](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/screenshot-2026-09-20-130013.png)
 
 *Figure 5. Updated ECHO design direction following testing and iteration.*
 
@@ -221,21 +221,21 @@ The physical form is still a concept direction rather than a fully engineered pr
 
 The team also produced a low-fidelity physical prototype using cardboard and a tablet. This prototype was used to explore the scale, screen placement, viewing angle and relationship between the physical enclosure and the digital interface.
 
-![Physical prototype front view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/WhatsApp%20Image%202026-09-18%20at%2016.10.22.jpeg)
+![Physical prototype front view](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/whatsapp-image-2026-09-18-at-16.10.22.jpeg)
 
-*Figure 7. Low-fidelity physical prototype showing the tablet integrated into a cardboard enclosure.*
+*Figure 6. Low-fidelity physical prototype showing the tablet integrated into a cardboard enclosure.*
 
-![Physical prototype side view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/WhatsApp%20Image%202026-09-18%20at%2016.10.21.jpeg)
+![Physical prototype side view](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/whatsapp-image-2026-09-18-at-16.10.21.jpeg)
 
-*Figure 8. Side view of the physical prototype showing its structure, viewing angle and support.*
+*Figure 7. Side view of the physical prototype showing its structure, viewing angle and support.*
 
 ### Digital experience
 
 The digital experience is the main storytelling interface. Users can listen to a story, watch a visual story, read supporting information, choose a story category, respond to an Echo and leave a memory, fact, question or moment for another user.
 
-![Prototype and installation relationship](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/ChatGPT%20Image%20Sep%2015%2C%202026%2C%2010_05_30%20PM.png)
+![Prototype and installation relationship](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/chatgpt-image-sep-15-2026-10-05-30-pm.png)
 
-*Figure 9. Current concept direction for the ECHO installation and its digital storytelling interface.*
+*Figure 8. Current concept direction for the ECHO installation and its digital storytelling interface.*
 
 ---
 
@@ -302,16 +302,16 @@ The working installation will be evaluated through additional testing focused on
 
 The project was developed collaboratively by all four team members. Team members contributed to idea generation, research discussions, concept comparison, prototyping, user testing, analysis and iteration.
 
-Itisha Srivastava
+### Itisha Srivastava
 I contributed to the development of ECHO throughout the design process, beginning with the initial pod/ear concept to listen and share stories that happened in UQ and participating in the analysis of the four proposed ideas before the team selected ECHO as our final concept. I helped develop the concept further by creating the storyboard, designing the digital prototype, and contributing to the planning of the user experience and interaction flow. I was involved in conducting user testing and analysing the findings from all four participants to identify key insights and areas for improvement. I also contributed to the design and construction of the physical cardboard installation alongside my teammates, helping translate the digital concept into a tangible interactive experience. Additionally, I contributed to documenting our design decisions, evaluation findings, and plans for the physical installation and hardware implementation in the project Wiki.
 
-Ishandeep Singh
+### Ishandeep Singh
 My contributions to the team included creating the low-fidelity UQ Stories prototype, which allowed students, alumni, staff, Indigenous community members, and others to share and interact with location-specific stories across the university campus. I conducted user testing of this prototype with three students and documented their feedback in our GitHub repository. I also contributed to the finalisation and selection of our final concept, UQ Echoes. Throughout the project, I consistently maintained and organised the GitHub repository according to the project brief, creating folders for each team member’s prototypes and user-testing materials, adding interview transcripts, and cleaning up the repository to ensure all documentation was easy to access. I created and managed the project’s GitHub issues, assigned tasks to the relevant team members, tracked their progress, and closed issues as they were completed. I also communicated consistently and effectively with my team, both in person during studio sessions and through our Discord channel, keeping team members informed about tasks, progress, and any changes made throughout the project.
 
-Keerthana Balamurugan
+### Keerthana Balamurugan
 I contributed to the user research, ideation, interaction design, prototyping, and user testing of ECHO. I interviewed UQ students and alumni about their engagement with UQ history, then analysed the findings with my teammates using affinity mapping to identify key themes and user needs. I proposed 6–10 concepts, including the UQ board game, which I tested through user interviews. After selecting ECHO as our final concept, I helped develop the interaction flow, book-based interface, digital prototype, and user experience. I conducted two rounds of user testing with around 10 participants, analysing both sets of results: the first focused on evaluating whether our UI was understandable and usable, while the second evaluated whether the physical book prototype and interaction made sense to users. I used these findings to inform design iterations, developed the Wizard-of-Oz prototype for our demo, and helped construct the physical cardboard book installation. In the future, I plan to use Arduino, distance sensors, and servo motors to make the book automatically open and use lighting to create a more responsive physical interaction.
 
-Inseo Park
+### Inseo Park
 Throughout the ECHO project, my key contributions were design ideation, prototyping, physical fabrication, and user testing. After brainstorming concepts with my team in Figma, I designed low-fidelity wireframes for a mobile scavenger hunt app that guided users across the UQ campus to learn about historical figures, artifacts, and architecture. I mapped the user flows and conducted initial usability testing to gather feedback. Once our history-storytelling direction was finalized, I fabricated a book-style physical housing for ECHO using cardboard in the GP South workshop. By embedding my iPad into the custom enclosure to run our digital prototype, I demonstrated how the final form factor would look and feel, ultimately leading additional on-campus user testing sessions to evaluate student interactions and collect qualitative feedback.
 
 ---
@@ -324,17 +324,17 @@ The testing helped us examine whether the physical object communicated its purpo
 
 The prototype was tested as an early representation of the final installation rather than a fully functional automated system. The findings will inform future refinement of the physical structure, accessibility, interaction distance and planned hardware components.
 
-![User interacting with the ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/Screenshot%202026-09-22%20044309.png)
+![User interacting with the ECHO physical prototype](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/screenshot-2026-09-22-044309.png)
 
-*Figure 10. User interacting with the ECHO Wizard-of-Oz prototype in an outdoor campus setting.*
+*Figure 9. User interacting with the ECHO Wizard-of-Oz prototype in an outdoor campus setting.*
 
-![Open ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/WhatsApp%20Image%202026-09-22%20at%2004.35.02.jpeg)
+![Open ECHO physical prototype](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/whatsapp-image-2026-09-22-at-04.35.02-1-.jpeg)
 
-*Figure 11. Open ECHO prototype showing the printed book cover, tablet interface and physical structure.*
+*Figure 10. Open ECHO prototype showing the printed book cover, tablet interface and physical structure.*
 
-![Closed ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/Week%209%20Stand%20Up/WhatsApp%20Image%202026-09-22%20at%2004.35.02%20%281%29.jpeg)
+![Closed ECHO physical prototype](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/whatsapp-image-2026-09-22-at-04.35.02.jpeg)
 
-*Figure 12. Closed ECHO prototype showing the book-inspired exterior and physical form.*
+*Figure 11. Closed ECHO prototype showing the book-inspired exterior and physical form.*
 
 ---
 

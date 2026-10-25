@@ -1,4 +1,4 @@
-# ECHO — Ethical Considerations
+# ECHO: Ethical Considerations
 
 ## 1. Purpose of This Wiki Page
 
@@ -15,7 +15,7 @@ ECHO combines:
 
 The purpose of this page is not to claim that ECHO is automatically ethical because it is designed to support belonging. Instead, it identifies where the experience could create harm, exclusion, discomfort or unintended consequences, and explains how the design team intends to respond.
 
-**Scope note:** The proximity-triggered book-opening interaction has been prototyped. The broader seven-location network and some Social Garden functions—particularly live presence, messaging, group interaction, notifications and public moderation—are still evolving. Risks are assessed for both the current prototype and the intended future service, and safeguards are labelled as requirements where they are not yet implemented.
+**Scope note:** The proximity-triggered book-opening interaction has been prototyped. The broader seven-location network and some Social Garden functions, particularly live presence, messaging, group interaction, notifications and public moderation, are still evolving. Risks are assessed for both the current prototype and the intended future service, and safeguards are labelled as requirements where they are not yet implemented.
 
 This assessment uses the **Ethical Disclaimer** approach from [Ethics for Designers](https://www.ethicsfordesigners.com/ethical-disclaimer). The method encourages designers to:
 
@@ -446,10 +446,10 @@ The final working prototype will be evaluated not only by whether the technology
 
 These sources inform the ethical review. They are guidance for design decisions, not a claim that ECHO has already met every recommendation.
 
-- [Ethics for Designers — Ethical Disclaimer](https://www.ethicsfordesigners.com/ethical-disclaimer) — the living-document framework used to structure this assessment.
-- [World Wide Web Consortium (W3C). Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/wcag/) (2024) — guidance on text alternatives, captions, colour contrast and operable interfaces.
-- [AIATSIS — Code of Ethics for Aboriginal and Torres Strait Islander Research](https://aiatsis.gov.au/research/ethical-research) (2020) — principles of meaningful engagement, reciprocity and responsible research with and about Aboriginal and Torres Strait Islander peoples and collections.
-- [Creative Workplaces — Practical ways to protect Indigenous Cultural and Intellectual Property (ICIP)](https://creativeworkplaces.gov.au/first-nations-relations/indigenous-cultural-and-intellectual-property-icip/practical-ways-protect) — guidance on community-defined protocols for cultural knowledge, stories and creative works.
+- [Ethics for Designers: Ethical Disclaimer](https://www.ethicsfordesigners.com/ethical-disclaimer): the living-document framework used to structure this assessment.
+- [World Wide Web Consortium (W3C). Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/wcag/) (2024): guidance on text alternatives, captions, colour contrast and operable interfaces.
+- [AIATSIS: Code of Ethics for Aboriginal and Torres Strait Islander Research](https://aiatsis.gov.au/research/ethical-research) (2020): principles of meaningful engagement, reciprocity and responsible research with and about Aboriginal and Torres Strait Islander peoples and collections.
+- [Creative Workplaces: Practical ways to protect Indigenous Cultural and Intellectual Property (ICIP)](https://creativeworkplaces.gov.au/first-nations-relations/indigenous-cultural-and-intellectual-property-icip/practical-ways-protect): guidance on community-defined protocols for cultural knowledge, stories and creative works.
 - Weld, G. C., Leibmann, L., Zhang, A. X., & Althoff, T. (2025). [Perceptions of Moderators as a Large-Scale Measure of Online Community Governance](https://doi.org/10.1145/3757644). *Proceedings of the ACM on Human-Computer Interaction, 9*(7). Relevant to the fact that moderation and governance need to fit the specific community.
 - Frith, J., & Richter, J. (2021). [Building participatory counternarratives: Pedagogical interventions through digital placemaking](https://doi.org/10.1177/1354856521991956). *Convergence, 27*(3), 696–710. Relevant to representing place histories through multiple voices rather than relying on a single official narrative.
 - Dias-Broens, A. S., Meeuwisse, M., & Severiens, S. (2024). [The definition and measurement of sense of belonging in higher education](https://doi.org/10.1016/j.edurev.2024.100622). *Educational Research Review, 45*, 100622. Helps frame belonging as a complex outcome that should be evaluated rather than assumed.

@@ -269,28 +269,55 @@ Discover UQ is the content and conversation layer. Themes organise curated histo
 The Social Garden is the shared social and spatial layer. An anonymous ID gives each user a character and a tree; each contribution grows into a flower. Users can revisit their own Echoes and saved threads, discover others' contributions and see how many individual traces make up a shared campus world. The location-specific map connects this digital landscape back to the real campus: each physical ECHO opens the stories of its own landmark and encourages students to visit another ECHO location to explore further.
 
 Together, the parts work as one experience: **the book invites discovery; Discover UQ provides the stories; threads let stories continue; and the Social Garden makes those contributions visible as a growing community.**
+## Trade Show Feedback: Did ECHO Solve the Problem?
+
+**Initial problem:** UQ's stories go unnoticed because students are busy or lack an accessible format, and new and international students may struggle to feel connected beyond class.
+
+### What we solved (concept level)
+
+| Problem need | What reviewers said | Result |
+|---|---|---|
+| Make history noticeable | ECHO makes history more engaging and personal than reading, and the books sit in context-rich spots like UQ Lakes | Solved |
+| Lower-pressure connection | Asynchronous interaction means no need to be online together, and it helps shy people connect | Solved |
+| Emotional attachment to place | The book works like a time capsule preserving everyone's traces | Solved |
+| Research-led design | Reviewers saw the link from research to design: small book form, and 4/4 testers preferring the Minecraft-style Garden | Solved |
+
+Reviewers were fellow students, not our target users. This is strong evidence that the concept works as designed, but not yet that it improves belonging.
+
+### What is left, and our plan
+
+| Gap | Why it is open | Plan |
+|---|---|---|
+| **Belonging** | Not tested, since it needs long-term, repeated use and our rounds were single-session | Run a longitudinal pilot with new and international students, measuring belonging before and after |
+| **Sustained use** | We can't yet tell whether students return, which also needs multiple uses over time | Track repeat visits, and add reasons to return (reply notifications, Q&A, polls, growing trees) |
+| **Scale** | The Garden hasn't been tested with a crowd. We already have a shortcut to your own tree, map cues and search, but they may not be intuitive enough with many trees and echoes | Make navigation and wayfinding more intuitive, test them with many users at once, and refine how contributions are surfaced as the Garden grows |
+| **Safety** | Anonymous IDs protect identity, but they don't stop inappropriate content or behaviour in a public social layer | Add content moderation and reporting, tested before any permanent deployment |
+
+**Conclusion:** ECHO is understood, valued and seen as distinctive. What remains is evidence of lasting outcomes: belonging, repeat use, scale and safety.
 
 ---
 
-## 6. Ethics and Future Development
+## 6. ## 7. Ethics and Future Development
 
 ### Ethics
 
 - **Privacy:** Use anonymous IDs and avoid collecting real names or unnecessary personal data.
 - **Consent:** Participation is voluntary; users choose what to view and contribute.
-- **Moderation:** Stories, comments and chats need clear moderation and reporting processes.
+- **Moderation and safety:** Anonymous IDs protect identity, but they do not stop inappropriate content or behaviour in a public social layer. Trade show reviewers raised the risk of misuse at a public installation, so stories, comments and chats need clear moderation and reporting processes, tested before any permanent deployment. We will moderate content rather than restrict access, so ECHO stays open and anonymous.
 - **First Nations rights and representation:** Include First Nations histories respectfully, with attention to cultural protocols, ownership, consent, privacy and authenticity. Stories should be developed with appropriate knowledge holders rather than treating cultural knowledge as unrestricted material.
 - **Access and safety:** Provide multilingual options, subtitles, readable controls, comfortable reach and a clear way to end an interaction. Plan for weather protection and the safety of a public installation.
+- **Evaluation ethics:** Our trade show reviewers were fellow students, not our target users. Future testing with new and international students will need informed consent, voluntary participation and privacy-respecting data collection.
 
 ### Future opportunities
 
-- **A living campus archive:** Preserve UQ's history alongside memories and experiences contributed by each new generation.
+- **A living campus archive:** Preserve UQ's history alongside memories and experiences contributed by each new generation. Trade show reviewers valued this, comparing the book to a time capsule that keeps everyone's traces.
 - **A campus-wide story network:** Connect the planned ECHO locations into one evolving map of the university's places, people and stories.
-- **Belonging beyond classrooms:** Help new students discover shared experiences and develop stronger connections with UQ.
+- **Belonging beyond classrooms:** Help new students discover shared experiences and develop stronger connections with UQ. Reviewers saw this potential, but belonging is not yet tested because it needs long-term, repeated use. We plan a longitudinal pilot with new and international students, measuring belonging before and after.
+- **Sustained use:** Study whether students return after a first visit by tracking repeat visits and contributions. We will add reasons to come back, such as reply notifications, Q&A, polls and trees that visibly grow.
 - **A richer social layer:** Evaluate and, where useful, add Q&A, polls, reply notifications, friends or messaging, and more ways for threads to continue.
-- **A clearer, more stable Garden:** Improve map cues, navigation, zoom and comments; make photo and voice contribution controls easier to see; and explore clearer tree growth, labels and prompts.
+- **A clearer, more stable Garden at scale:** We already have a shortcut to your own tree, map cues and search, but they may not be intuitive enough with many trees and echoes. We will make navigation and wayfinding more intuitive, test them with many users at once, and refine how contributions are surfaced as the Garden grows. We will also improve map cues, zoom and comments, make photo and voice contribution controls easier to see, and explore clearer tree growth, labels and prompts.
+- **Trusted moderation:** Develop content moderation and reporting for stories, comments and chats, and test it before any permanent deployment.
 - **History shaped by everyone:** Work with students, staff, archives and First Nations communities to preserve diverse stories accurately and respectfully.
-
 ---
 
 ## 7. Team Contributions

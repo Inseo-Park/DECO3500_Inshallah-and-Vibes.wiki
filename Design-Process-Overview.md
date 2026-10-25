@@ -4,6 +4,17 @@
 
 DECO3500 Social & Mobile Computing · Semester 2, 2026
 
+**Team name:** Inshallah and Vibes
+
+| Team member | Student number |
+| --- | --- |
+| Itisha Srivastava | To be supplied |
+| Ishandeep Singh | 48081186 |
+| Keerthana Balamurugan | To be supplied |
+| Inseo Park | To be supplied |
+
+**GitHub repository:** [https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes)
+
 ## Poster and promotional material
 
 [Final poster](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/final-poster.pdf) · [Brochure: sheet 1](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/brochure-a4-01.pdf) · [Brochure: sheet 2](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/brochure-a4-02.pdf)
@@ -89,7 +100,7 @@ All four members contributed to research, concept discussion, evaluation and phy
 
 ## Supplementary documentation
 
-[Research and evidence register](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/research-summary.md) · [Detailed iterations](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/iterations.md) · [Full contribution statements](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/team-contributions.md) · [Ethics](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/wiki/Ethical-Considerations)
+[Research and evidence register](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/research-summary.md) · [Detailed iterations](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/iterations.md) · [Full contribution statements](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/team-contributions.md) · [Ethics](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/wiki/ethical-considerations.md)
 
 ## References
 

@@ -30,7 +30,7 @@ No installation or terminal commands are needed. If choosing a location opens it
 
 Create an ECHO ID, or choose **Show me a full profile** to try the example `LAKEWALKER-07` profile. No account or password is needed.
 
-For optional live linking between two devices and further usage details, see the [prototype guide](docs/prototype-guide.md).
+For optional live linking between two devices and further usage details, see the [prototype guide](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/prototype-guide.md).
 
 ## Summary
 

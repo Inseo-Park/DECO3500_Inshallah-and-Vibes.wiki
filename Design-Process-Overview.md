@@ -272,7 +272,7 @@ Together, the parts work as one experience: **the book invites discovery; Discov
 
 ---
 
-## 6.Trade Show Feedback: Did ECHO Solve the Problem?
+## 6.Final Trade Show Feedback: Did ECHO Solve the Problem?
 
 **Initial problem:** UQ's stories go unnoticed because students are busy or lack an accessible format, and new and international students may struggle to feel connected beyond class.
 

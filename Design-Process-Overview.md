@@ -103,7 +103,7 @@ All four members contributed to research, concept discussion, evaluation and phy
 
 ## Supplementary documentation
 
-[Research and evidence register](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/research-summary.md) · [Detailed iterations](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/iterations.md) · [Full contribution statements](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/team-contributions.md) · [Ethics](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/wiki/ethical-considerations.md) · [Team decisions and records](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/team-records.md)
+[Research and evidence register](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/research-summary.md) · [Detailed iterations](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/iterations.md) · [Full contribution statements](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/team-contributions.md) · [Ethics](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/wiki/Ethical-Considerations) · [Team decisions and records](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/team-records.md)
 
 ## References
 

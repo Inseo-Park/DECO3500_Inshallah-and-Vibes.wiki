@@ -11,7 +11,7 @@ Our aim is to help students, especially new and international students, and peop
 
 ## Project Links
 
-> **Image note:** Existing process photographs remain in `docs/process/week-09/images/`. The newer Social Garden feedback sheets, `02-design-decisions.png`, and the final exhibition photographs are linked from `docs/process/week-09/` (the folder root). Upload the assets from the accompanying package to those exact locations and commit them to `main` before expecting the Wiki embeds to display.
+> **Image note:** Supporting images use the current filenames in `docs/process/week-09/images/` and the Week 9 folder. The links below use raw GitHub URLs for the Wiki.
 
 - [Poster and promotional material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/exhibition)
 - [Digital prototype: ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype)
@@ -57,7 +57,7 @@ Students already have familiar places where they study, relax or spend time betw
 
 <a id="figure-1"></a>
 
-![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/screenshot-2026-09-20-125346.png)
+![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/concept-selection-rationale.png)
 
 *Figure 1. Early ECHO concept visualisation showing the proposed interaction direction and campus setting.*
 
@@ -93,7 +93,7 @@ The team selected ECHO because it could fit into an existing break, work for one
 
 <a id="figure-2"></a>
 
-![Design decisions from research](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/02-design-decisions.png)
+![Design decisions from research](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/research-design-decisions-infographic.png)
 
 *Figure 2. Summary of themes, evidence and design decisions from early student feedback.*
 
@@ -120,19 +120,19 @@ These findings drove the move from a larger pod to a **small book beside existin
 
 <a id="figure-3"></a>
 
-![User testing in a campus setting](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/user-testing-1.jpeg)
+![User testing in a campus setting](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/campus-user-testing-tablet-on-lawn.jpeg)
 
 *Figure 3. User evaluation of the ECHO prototype in an outdoor campus setting.*
 
 <a id="figure-4"></a>
 
-![Additional user testing](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/user-testing-4.jpeg)
+![Additional user testing](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/campus-user-testing-group-discussion.jpeg)
 
 *Figure 4. Students interacting with the prototype and discussing the experience.*
 
 <a id="figure-5"></a>
 
-![Updated physical design direction](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/screenshot-2026-09-20-130013.png)
+![Updated physical design direction](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/research-design-decisions-flowchart.png)
 
 *Figure 5. Updated ECHO design direction following the physical concept evaluation.*
 
@@ -140,19 +140,19 @@ These findings drove the move from a larger pod to a **small book beside existin
 
 <a id="figure-6"></a>
 
-![User interacting with the ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/screenshot-2026-09-22-044309.png)
+![User interacting with the ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/wizard-of-oz-testing.png)
 
 *Figure 6. User interacting with the ECHO Wizard-of-Oz prototype in an outdoor campus setting.*
 
 <a id="figure-7"></a>
 
-![Open ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/whatsapp-image-2026-09-22-at-04.35.02-1-.jpeg)
+![Open ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-prototype-decorated-open.jpeg)
 
 *Figure 7. Open ECHO prototype showing the printed book cover, tablet interface and physical structure.*
 
 <a id="figure-8"></a>
 
-![Closed ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/whatsapp-image-2026-09-22-at-04.35.02.jpeg)
+![Closed ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-prototype-decorated-closed.jpeg)
 
 *Figure 8. Closed ECHO prototype showing the book-inspired exterior and physical form.*
 
@@ -170,7 +170,7 @@ The concept also includes live avatars representing users at other ECHO location
 
 <a id="figure-9"></a>
 
-![Prototype and installation relationship](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/chatgpt-image-sep-15-2026-10-05-30-pm.png)
+![Prototype and installation relationship](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-installation-concept-render.png)
 
 *Figure 9. Concept direction showing the relationship between the physical installation and the digital storytelling experience.*
 
@@ -191,13 +191,13 @@ This round strengthened the Minecraft-style Garden as the main direction and cre
 
 <a id="figure-10"></a>
 
-![Round 3 Social Garden feedback, page 1 of 2: prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-2.jpeg)
+![Round 3 Social Garden feedback, page 1 of 2: prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/social-garden-feedback-page-1.jpeg)
 
 *Figure 10. Trade-show feedback, page 1 of 2: feedback from four participants showing the preferred Garden direction and the main interface issues identified.*
 
 <a id="figure-11"></a>
 
-![Round 3 Social Garden feedback, page 2 of 2: collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-1.jpeg)
+![Round 3 Social Garden feedback, page 2 of 2: collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/social-garden-feedback-page-2.jpeg)
 
 *Figure 11. Trade-show feedback, page 2 of 2: further feedback on social interaction, world-building, accessibility and inclusion from the same evaluation round.*
 
@@ -209,13 +209,13 @@ The work focused on getting the sensing and opening interaction to operate as pa
 
 <a id="figure-12"></a>
 
-![Physical prototype front view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/whatsapp-image-2026-09-18-at-16.10.22.jpeg)
+![Physical prototype front view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-prototype-open-front.jpeg)
 
 *Figure 12. Book prototype with the tablet integrated into the physical enclosure.*
 
 <a id="figure-13"></a>
 
-![Physical prototype side view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/whatsapp-image-2026-09-18-at-16.10.21.jpeg)
+![Physical prototype side view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-prototype-open-side.jpeg)
 
 *Figure 13. Side view showing the physical structure and viewing angle.*
 

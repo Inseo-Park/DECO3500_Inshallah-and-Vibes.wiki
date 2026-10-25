@@ -10,7 +10,7 @@ DECO3500 Social & Mobile Computing · Semester 2, 2026
 | --- | --- |
 | Itisha Srivastava | To be supplied |
 | Ishandeep Singh | 48081186 |
-| Keerthana Balamurugan | To be supplied |
+| Keerthana Balamurugan | 48327848 |
 | Inseo Park | To be supplied |
 
 **GitHub repository:** [https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes)

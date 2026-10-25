@@ -178,7 +178,7 @@ The concept also includes live avatars representing users at other ECHO location
 
 A third round of feedback evaluated the Social Garden direction with **four participants**. The clearest result was that **4/4 participants preferred the Minecraft-style Social Garden** over the alternative version, describing it as easier to understand, less confusing and more engaging.
 
-The feedback sheets in [Figure 10](#figure-10) and [Figure 11](#figure-11) record the issues and suggestions from this round. [Figure 10](#figure-10) focuses on the preferred prototype direction, navigation, map discoverability and interaction quality; [Figure 11](#figure-11) extends the feedback to social interaction, world-building, accessibility and inclusion. The main themes were:
+The feedback sheets in [Figure 10](#figure-10) and [Figure 11](#figure-11) record the issues and suggestions from this round. [Figure 10](#figure-10), page 1 of 2, focuses on the preferred prototype direction, navigation, map discoverability and interaction quality; [Figure 11](#figure-11), page 2 of 2, extends the feedback to social interaction, world-building, accessibility and inclusion. The main themes were:
 
 - **Navigation and onboarding:** users asked for click-through steps instead of a timer, a clearer back button and a more visible home button.
 - **Orientation and discoverability:** participants wanted a campus map, a clear current-location cue, better search/discovery tools and a shortcut back to their own tree or previous contributions.
@@ -191,15 +191,15 @@ This round strengthened the Minecraft-style Garden as the main direction and cre
 
 <a id="figure-10"></a>
 
-![Round 3 Social Garden feedback: prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-1.jpeg)
+![Round 3 Social Garden feedback, page 1 of 2: prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-2.jpeg)
 
-*Figure 10. Trade-show feedback from four participants, showing the preferred Garden direction and the main interface issues identified.*
+*Figure 10. Trade-show feedback, page 1 of 2: feedback from four participants showing the preferred Garden direction and the main interface issues identified.*
 
 <a id="figure-11"></a>
 
-![Round 3 Social Garden feedback: collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-2.jpeg)
+![Round 3 Social Garden feedback, page 2 of 2: collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-1.jpeg)
 
-*Figure 11. Further feedback themes and design recommendations from the same evaluation round.*
+*Figure 11. Trade-show feedback, page 2 of 2: further feedback on social interaction, world-building, accessibility and inclusion from the same evaluation round.*
 
 ### Prototype 4: connecting the physical book to the interaction (Week 11)
 

@@ -50,10 +50,9 @@ Our theoretical grounding connected belonging, relationships and place. Allen et
 
 To keep the design traceable, we linked interview themes to prototype decisions and used each round to answer a different question: initial discovery, physical comfort, then social visibility and navigation. We kept logs, transcripts and comparison notes separate because their samples and methods differ.
 
-<figure style="margin: 16px 0 20px; text-align: center; break-inside: avoid; page-break-inside: avoid;">
-  <img src="https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/concept-selection-rationale.png" alt="Early concept-selection rationale" width="680" height="341" style="display: block; width: 100%; max-width: 680px; height: auto; margin: 0 auto; object-fit: contain; image-orientation: from-image;">
-  <figcaption style="margin-top: 8px; font-size: 0.9em; line-height: 1.4; font-style: italic;">Figure 1. Early rationale comparing ECHO with alternative concepts.</figcaption>
-</figure>
+![Early concept-selection rationale](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/concept-selection-rationale.png)
+
+*Figure 1. Early rationale comparing ECHO with alternative concepts.*
 
 ### Discovery before contribution: Week 8
 
@@ -63,10 +62,9 @@ The [16 September interaction log](https://github.com/Inseo-Park/DECO3500_Inshal
 
 Cardboard, a tablet and Wizard-of-Oz facilitation let us explore scale, viewing angle and public comfort before automating the object. [Interview feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/interview-quotes.md) described feeling watched in larger installations and wanting quick photo or voice contributions. We moved towards a small book beside familiar seating, keeping exploration voluntary and less conspicuous.
 
-<figure style="margin: 16px 0 20px; text-align: center; break-inside: avoid; page-break-inside: avoid;">
-  <img src="https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/wizard-of-oz-testing.png" alt="Outdoor Wizard-of-Oz testing" width="180" height="320" style="display: block; width: auto; height: 320px; max-width: 100%; margin: 0 auto; object-fit: contain; image-orientation: from-image;">
-  <figcaption style="margin-top: 8px; font-size: 0.9em; line-height: 1.4; font-style: italic;">Figure 2. Outdoor testing explored the book's approachability and screen placement.</figcaption>
-</figure>
+![Outdoor Wizard-of-Oz testing](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/wizard-of-oz-testing.png)
+
+*Figure 2. Outdoor testing explored the book's approachability and screen placement.*
 
 ### Making participation visible: Week 10
 
@@ -76,20 +74,13 @@ Feedback that the experience could remain individual prompted the flower-and-tre
 
 An Arduino, distance sensor and servo motors added an approach-triggered opening mechanism, revealing the tablet inside. We brought the book, digital experience and promotional material together for exhibition. [Final trade-show feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/exhibition/Tradeshow%20Feedback) valued contextual history, low-pressure interaction and the book as a time capsule. These peer responses indicate conceptual appeal; they do not establish lasting belonging.
 
-<table role="presentation" style="width: 100%; table-layout: fixed; margin: 16px 0 20px; border: 0; border-collapse: collapse; break-inside: avoid; page-break-inside: avoid;">
-  <tbody>
-    <tr style="background: transparent; border: 0;">
-      <td width="50%" align="center" style="width: 50%; vertical-align: top; padding: 0 10px 0 0; border: 0;">
-        <img src="https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-closed-book.jpeg" alt="Final exhibition book, closed" width="240" height="320" style="display: block; width: 240px; max-width: 100%; height: auto; margin: 0 auto; object-fit: contain; image-orientation: from-image;">
-        <p style="margin: 8px 0 0; font-size: 0.9em; line-height: 1.4; font-style: italic;">Figure 3. Closed book at the exhibition.</p>
-      </td>
-      <td width="50%" align="center" style="width: 50%; vertical-align: top; padding: 0 0 0 10px; border: 0;">
-        <img src="https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-open-book.jpeg" alt="Final exhibition book, open" width="240" height="320" style="display: block; width: 240px; max-width: 100%; height: auto; margin: 0 auto; object-fit: contain; image-orientation: from-image;">
-        <p style="margin: 8px 0 0; font-size: 0.9em; line-height: 1.4; font-style: italic;">Figure 4. Open book revealing the digital interface.</p>
-      </td>
-    </tr>
-  </tbody>
-</table>
+![Final exhibition book, closed](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-closed-book.jpeg)
+
+*Figure 3. Closed book at the exhibition.*
+
+![Final exhibition book, open](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-open-book.jpeg)
+
+*Figure 4. Open book revealing the digital interface.*
 
 ### Limitations and next steps
 

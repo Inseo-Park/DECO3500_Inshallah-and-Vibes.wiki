@@ -53,7 +53,9 @@ UQ has a rich history, but many stories behind its places, people and events go 
 Secondary research supports this problem space. Belonging is linked to student wellbeing and engagement (Allen et al., 2021), and learning the history of a place can strengthen cultural identity and attachment to it (Chan et al., 2024). Campus history is also often invisible to students, and research suggests it should be told through multiple voices rather than one official story (Peace & Shearer, 2017), ideally through the places people already move through (Fagence, 2017).
 To ground our content in accurate historical knowledge, we emailed a UQ History convenor, who suggested topics to focus on, including student activism, campus culture and the move from Gardens Point to St Lucia, and pointed us to the Fryer Library collection as a source.
 
-Students already have familiar places where they study, relax or spend time between classes. Instead of asking them to attend a separate event or complete a long resource, ECHO brings stories into those existing routines. It connects three things: **the place where a story belongs, the people who contribute to it, and the students who discover it later.**
+Students already have familiar places where they study, relax or spend time between classes. Instead of asking them to attend a separate event or complete a long resource, ECHO brings stories into those existing routines. It connects three things: **the place where a story belongs, the people who contribute to it, and the students who discover it later.** The early concept visualisation in [Figure 1](#figure-1) introduces how this place-based interaction could fit into a campus setting.
+
+<a id="figure-1"></a>
 
 ![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/screenshot-2026-09-20-125346.png)
 
@@ -87,7 +89,9 @@ During early concept exploration, the team considered four directions:
 - **Scavenger Hunt:** encouraged physical exploration, but required students to travel between locations and could be difficult during short breaks.
 - **Story Pods:** offered a quiet way to listen and share, but a large enclosed structure could feel intimidating or attract unwanted attention.
 
-The team selected ECHO because it could fit into an existing break, work for one person at a time, offer different levels of engagement and let a story continue after its original contributor had left. The first physical direction grew out of the Story Pod / listening-pod idea, but testing showed that the experience needed to feel smaller, more casual and easier to approach.
+The team selected ECHO because it could fit into an existing break, work for one person at a time, offer different levels of engagement and let a story continue after its original contributor had left. The first physical direction grew out of the Story Pod / listening-pod idea, but testing showed that the experience needed to feel smaller, more casual and easier to approach. [Figure 2](#figure-2) summarises how themes from early student feedback informed these design decisions.
+
+<a id="figure-2"></a>
 
 ![Design decisions from research](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/02-design-decisions.png)
 
@@ -108,31 +112,45 @@ The key insight was that discovery was the more natural first step. The experien
 
 ### Prototype 2: use the physical book to test comfort, scale and approachability
 
-The next round used a cardboard book, a printed cover and a tablet to simulate the installation through a Wizard-of-Oz setup. This let the team evaluate scale, screen placement, viewing angle and interaction in a public campus setting before automating the mechanism.
+The next round used a cardboard book, a printed cover and a tablet to simulate the installation through a Wizard-of-Oz setup. This let the team evaluate scale, screen placement, viewing angle and interaction in a public campus setting before automating the mechanism. [Figure 3](#figure-3) and [Figure 4](#figure-4) document students interacting with the prototype and discussing the experience in that setting.
 
 Testing showed that a large, show-like installation could make users feel exposed. One participant said the larger concept felt like “I'm sitting in front of everyone,” while a different participant wanted a very quick way to contribute because they were between classes and did not have much “thought power.” Another liked “the aspect of leaving something to the next person.” Students also noticed overlooked campus details, including native berries and plants in a garden.
 
-These findings drove the move from a larger pod to a **small book beside existing seating**. The book is closed when idle and opens when someone approaches; the screen inside becomes the main storytelling interface. The intended interaction is an invitation, not a public performance.
+These findings drove the move from a larger pod to a **small book beside existing seating**. The book is closed when idle and opens when someone approaches; the screen inside becomes the main storytelling interface. The intended interaction is an invitation, not a public performance. [Figure 5](#figure-5) illustrates the updated physical design direction following this evaluation.
+
+<a id="figure-3"></a>
 
 ![User testing in a campus setting](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/user-testing-1.jpeg)
 
 *Figure 3. User evaluation of the ECHO prototype in an outdoor campus setting.*
 
+<a id="figure-4"></a>
+
 ![Additional user testing](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/user-testing-4.jpeg)
 
 *Figure 4. Students interacting with the prototype and discussing the experience.*
+
+<a id="figure-5"></a>
 
 ![Updated physical design direction](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/screenshot-2026-09-20-130013.png)
 
 *Figure 5. Updated ECHO design direction following the physical concept evaluation.*
 
+[Figure 6](#figure-6) documents the Wizard-of-Oz prototype being used outdoors. The open view in [Figure 7](#figure-7) shows how the tablet fits inside the book, while the closed view in [Figure 8](#figure-8) shows the exterior presented before an interaction begins. Together, these views document the physical form used to explore approachability and screen placement.
+
+<a id="figure-6"></a>
+
 ![User interacting with the ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/screenshot-2026-09-22-044309.png)
 
 *Figure 6. User interacting with the ECHO Wizard-of-Oz prototype in an outdoor campus setting.*
 
+<a id="figure-7"></a>
+
 ![Open ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/whatsapp-image-2026-09-22-at-04.35.02-1-.jpeg)
 
 *Figure 7. Open ECHO prototype showing the printed book cover, tablet interface and physical structure.*
+
+<a id="figure-8"></a>
 
 ![Closed ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/whatsapp-image-2026-09-22-at-04.35.02.jpeg)
 
@@ -148,7 +166,9 @@ The early experience could let a student leave a contribution, but the team felt
 
 **The UQ Social Garden** makes the social layer visible. Each anonymous user is represented by a character and has a tree; every Echo, thread or contribution grows into a flower on that tree. Users can revisit their contributions and saved threads, explore other people's trees and discover the stories they have left behind. The map is tied to physical locations: the landmark for the current ECHO site is open, while other landmarks are covered or unavailable until a student visits the corresponding location. This makes the Garden both a record of participation and a reason to explore other parts of UQ.
 
-The concept also includes live avatars representing users at other ECHO locations, with options to visit trees, use quick actions and chat or form groups. These cross-location interactions are part of the intended social experience and require further implementation and evaluation before being treated as a validated outcome.
+The concept also includes live avatars representing users at other ECHO locations, with options to visit trees, use quick actions and chat or form groups. These cross-location interactions are part of the intended social experience and require further implementation and evaluation before being treated as a validated outcome. [Figure 9](#figure-9) illustrates the relationship between the physical installation and its digital storytelling interface, which provides the foundation for the expanded social experience.
+
+<a id="figure-9"></a>
 
 ![Prototype and installation relationship](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/chatgpt-image-sep-15-2026-10-05-30-pm.png)
 
@@ -158,7 +178,7 @@ The concept also includes live avatars representing users at other ECHO location
 
 A third round of feedback evaluated the Social Garden direction with **four participants**. The clearest result was that **4/4 participants preferred the Minecraft-style Social Garden** over the alternative version, describing it as easier to understand, less confusing and more engaging.
 
-The feedback also surfaced practical issues and opportunities:
+The feedback sheets in [Figure 10](#figure-10) and [Figure 11](#figure-11) record the issues and suggestions from this round. [Figure 10](#figure-10) focuses on the preferred prototype direction, navigation, map discoverability and interaction quality; [Figure 11](#figure-11) extends the feedback to social interaction, world-building, accessibility and inclusion. The main themes were:
 
 - **Navigation and onboarding:** users asked for click-through steps instead of a timer, a clearer back button and a more visible home button.
 - **Orientation and discoverability:** participants wanted a campus map, a clear current-location cue, better search/discovery tools and a shortcut back to their own tree or previous contributions.
@@ -169,9 +189,13 @@ The feedback also surfaced practical issues and opportunities:
 
 This round strengthened the Minecraft-style Garden as the main direction and created a clearer refinement list. Navigation, location cues, interaction stability and contribution visibility were treated as immediate design priorities. Ideas such as polls, Q&A and more elaborate garden personalisation remain opportunities for continued iteration rather than being presented as validated final features.
 
+<a id="figure-10"></a>
+
 ![Round 3 Social Garden feedback: prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-1.jpeg)
 
 *Figure 10. Trade-show feedback from four participants, showing the preferred Garden direction and the main interface issues identified.*
+
+<a id="figure-11"></a>
 
 ![Round 3 Social Garden feedback: collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-2.jpeg)
 
@@ -181,11 +205,15 @@ This round strengthened the Minecraft-style Garden as the main direction and cre
 
 The team then developed the Arduino-based physical interaction. A proximity sensor detects when someone comes close to the book and triggers the opening mechanism, revealing the screen inside. This moves the book beyond the earlier Wizard-of-Oz simulation and makes the relationship between approach, opening and digital discovery tangible.
 
-The work focused on getting the sensing and opening interaction to operate as part of the prototype and refining how the physical object, screen and user journey fit together. It is a working prototype interaction, not yet a weatherproof, permanent campus installation.
+The work focused on getting the sensing and opening interaction to operate as part of the prototype and refining how the physical object, screen and user journey fit together. It is a working prototype interaction, not yet a weatherproof, permanent campus installation. The front view in [Figure 12](#figure-12) and side view in [Figure 13](#figure-13) show the tablet enclosure and viewing angle considered when integrating the physical object with the screen-based experience.
+
+<a id="figure-12"></a>
 
 ![Physical prototype front view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/whatsapp-image-2026-09-18-at-16.10.22.jpeg)
 
 *Figure 12. Book prototype with the tablet integrated into the physical enclosure.*
+
+<a id="figure-13"></a>
 
 ![Physical prototype side view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/whatsapp-image-2026-09-18-at-16.10.21.jpeg)
 
@@ -193,11 +221,15 @@ The work focused on getting the sensing and opening interaction to operate as pa
 
 ### Final integration and showcase (Week 12)
 
-The final stage brought the physical book, digital experience, Social Garden direction and exhibition communication together. The A2 poster and exhibition pamphlet explain the problem, target audience, research insights, solutions, ethics and future opportunities as one design story. The photos below document the final book-style prototype as displayed for demonstration, including the closed exterior and the open interface. The prototype remains an evolving proof of concept; the wider network and some live social features need further testing and implementation.
+The final stage brought the physical book, digital experience, Social Garden direction and exhibition communication together. The A2 poster and exhibition pamphlet explain the problem, target audience, research insights, solutions, ethics and future opportunities as one design story. [Figure 14](#figure-14) documents the closed book and tabletop presentation at the exhibition. [Figure 15](#figure-15) shows the book open with the tablet interface revealed, making the transition from exterior object to digital interaction visible. The prototype remains an evolving proof of concept; the wider network and some live social features need further testing and implementation.
+
+<a id="figure-14"></a>
 
 ![Final ECHO book prototype displayed closed, showing the exterior cover](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-closed-book.jpeg)
 
 *Figure 14. Final ECHO book displayed closed during the exhibition, showing the exterior and tabletop presentation.*
+
+<a id="figure-15"></a>
 
 ![Final ECHO book prototype displayed open, showing the tablet interface](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-open-book.jpeg)
 
@@ -207,7 +239,7 @@ The final stage brought the physical book, digital experience, Social Garden dir
 
 ## 4. User Research, Thematic Analysis and Design Insights
 
-The rounds addressed different questions, so their samples should not be combined as if they were a single study.
+The rounds addressed different questions, so their samples should not be combined as if they were a single study. The table below brings together the early design synthesis in [Figure 2](#figure-2), the physical evaluation documented in [Figure 3](#figure-3), [Figure 4](#figure-4) and [Figure 6](#figure-6), and the later Social Garden feedback in [Figure 10](#figure-10) and [Figure 11](#figure-11).
 
 | Theme from research and testing | Evidence / observation | Design insight and response |
 |---|---|---|
@@ -226,7 +258,7 @@ The A2 poster also summarises the broader research as **67% showing interest in 
 
 ### Physical installation
 
-The physical installation is a compact, book-shaped object placed beside familiar campus seating and locations such as UQ Lakes or the Great Court. When a person approaches, the proximity sensor triggers the book to open and reveal the interface. The screen is the main interaction point; the physical book provides a recognisable, place-based invitation to explore.
+The physical installation is a compact, book-shaped object placed beside familiar campus seating and locations such as UQ Lakes or the Great Court. When a person approaches, the proximity sensor triggers the book to open and reveal the interface. The screen is the main interaction point; the physical book provides a recognisable, place-based invitation to explore. The exhibition views in [Figure 14](#figure-14) and [Figure 15](#figure-15) show the closed and open presentation of this book-shaped interface.
 
 ### Discover UQ
 

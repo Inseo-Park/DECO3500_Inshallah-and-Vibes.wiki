@@ -1,11 +1,11 @@
-# ECHO — Design Process Overview
+# ECHO: Design Process Overview
 
 > **ECHO: Discover a story. Leave something behind.**  
-> **DECO3500 Social & Mobile Computing — Semester 2, 2026**
+> **DECO3500 Social & Mobile Computing: Semester 2, 2026**
 
 ECHO is a place-based storytelling experience that connects UQ's history with the experiences students create today. Small, book-shaped installations are placed in familiar campus locations, while a digital experience lets students discover stories, add to existing threads and connect through a shared, Minecraft-inspired campus world.
 
-Our aim is to help students—especially new and international students, and people who prefer lower-pressure ways of socialising—feel more connected to UQ beyond the classroom. ECHO now brings together two connected digital spaces: **Discover UQ**, where stories are organised into themed threads, and the **UQ Social Garden**, where anonymous contributions grow into a shared campus landscape.
+Our aim is to help students, especially new and international students, and people who prefer lower-pressure ways of socialising, feel more connected to UQ beyond the classroom. ECHO now brings together two connected digital spaces: **Discover UQ**, where stories are organised into themed threads, and the **UQ Social Garden**, where anonymous contributions grow into a shared campus landscape.
 
 ---
 
@@ -14,7 +14,7 @@ Our aim is to help students—especially new and international students, and peo
 > **Image note:** Existing process photographs remain in `docs/process/week-09/images/`. The newer Social Garden feedback sheets, `02-design-decisions.png`, and the final exhibition photographs are linked from `docs/process/week-09/` (the folder root). Upload the assets from the accompanying package to those exact locations and commit them to `main` before expecting the Wiki embeds to display.
 
 - [Poster and promotional material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/exhibition)
-- [Digital prototype — ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype)
+- [Digital prototype: ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype)
 - [GitHub repository](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes)
 - [Week 9 stand-up documentation](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/process/week-09)
 - [User research and interview findings](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/evaluation/social-garden-feedback.md)
@@ -42,7 +42,7 @@ Our aim is to help students—especially new and international students, and peo
 6. In the Social Garden, explore your tree, revisit contributions and saved threads, and discover other users' trees and Echoes.
 7. Explore the landmark connected to the current ECHO location. Other landmarks are shown as unavailable from that location, encouraging students to visit another ECHO site to discover its stories.
 
-Some cross-location features—such as live user presence, chat and a fully connected seven-location network—remain part of the intended experience and need further implementation and evaluation.
+Some cross-location features, such as live user presence, chat and a fully connected seven-location network, remain part of the intended experience and need further implementation and evaluation.
 
 ---
 
@@ -78,7 +78,7 @@ The project evolved through a sequence of research, prototyping and refinement. 
 
 ## 3. The Design Journey: From Hidden History to a Shared Campus World
 
-### Starting point — comparing concepts and finding the right interaction
+### Starting point: comparing concepts and finding the right interaction
 
 During early concept exploration, the team considered four directions:
 
@@ -93,7 +93,7 @@ The team selected ECHO because it could fit into an existing break, work for one
 
 *Figure 2. Summary of themes, evidence and design decisions from early student feedback.*
 
-### Prototype 1 — test the digital experience before committing to the object
+### Prototype 1: test the digital experience before committing to the object
 
 The first digital prototype tested the basic journey: enter ECHO, choose to discover or share, select a category, experience a story and optionally leave an Echo. It offered text, audio and video so the team could learn whether students wanted one format or a choice.
 
@@ -106,7 +106,7 @@ The first logged test took place on **16 September 2026** and recorded **10 sess
 
 The key insight was that discovery was the more natural first step. The experience should not ask someone to contribute before they have found something meaningful. This led to a discovery-first journey, with contribution as an optional next action.
 
-### Prototype 2 — use the physical book to test comfort, scale and approachability
+### Prototype 2: use the physical book to test comfort, scale and approachability
 
 The next round used a cardboard book, a printed cover and a tablet to simulate the installation through a Wizard-of-Oz setup. This let the team evaluate scale, screen placement, viewing angle and interaction in a public campus setting before automating the mechanism.
 
@@ -138,7 +138,7 @@ These findings drove the move from a larger pod to a **small book beside existin
 
 *Figure 8. Closed ECHO prototype showing the book-inspired exterior and physical form.*
 
-### The next design question — how can individual traces become social?
+### The next design question: how can individual traces become social?
 
 The early experience could let a student leave a contribution, but the team felt that comments and individual posts alone did not make the wider social experience visible. This led to the **UQ Social Garden**, developed alongside Discover UQ rather than as a separate unrelated app.
 
@@ -154,7 +154,7 @@ The concept also includes live avatars representing users at other ECHO location
 
 *Figure 9. Concept direction showing the relationship between the physical installation and the digital storytelling experience.*
 
-### Prototype 3 — trade-show feedback refined the Social Garden (Week 10)
+### Prototype 3: trade-show feedback refined the Social Garden (Week 10)
 
 A third round of feedback evaluated the Social Garden direction with **four participants**. The clearest result was that **4/4 participants preferred the Minecraft-style Social Garden** over the alternative version, describing it as easier to understand, less confusing and more engaging.
 
@@ -169,15 +169,15 @@ The feedback also surfaced practical issues and opportunities:
 
 This round strengthened the Minecraft-style Garden as the main direction and created a clearer refinement list. Navigation, location cues, interaction stability and contribution visibility were treated as immediate design priorities. Ideas such as polls, Q&A and more elaborate garden personalisation remain opportunities for continued iteration rather than being presented as validated final features.
 
-![Round 3 Social Garden feedback — prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-1.jpeg)
+![Round 3 Social Garden feedback: prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-1.jpeg)
 
 *Figure 10. Trade-show feedback from four participants, showing the preferred Garden direction and the main interface issues identified.*
 
-![Round 3 Social Garden feedback — collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-2.jpeg)
+![Round 3 Social Garden feedback: collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-2.jpeg)
 
 *Figure 11. Further feedback themes and design recommendations from the same evaluation round.*
 
-### Prototype 4 — connecting the physical book to the interaction (Week 11)
+### Prototype 4: connecting the physical book to the interaction (Week 11)
 
 The team then developed the Arduino-based physical interaction. A proximity sensor detects when someone comes close to the book and triggers the opening mechanism, revealing the screen inside. This moves the book beyond the earlier Wizard-of-Oz simulation and makes the relationship between approach, opening and digital discovery tangible.
 

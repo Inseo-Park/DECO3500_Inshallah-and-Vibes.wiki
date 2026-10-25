@@ -8,7 +8,7 @@ DECO3500 Social & Mobile Computing · Semester 2, 2026
 
 | Team member | Student number |
 | --- | --- |
-| Itisha Srivastava | To be supplied |
+| Itisha Srivastava | 50050635 |
 | Ishandeep Singh | 48081186 |
 | Keerthana Balamurugan | 48327848 |
 | Inseo Park | 49078437 |

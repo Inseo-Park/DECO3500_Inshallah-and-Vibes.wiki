@@ -362,6 +362,27 @@ The first working version will use a controlled local prototype rather than a fu
 
 ---
 
+### 5.12 Fair Visibility
+
+#### Potential risk
+
+As more students post stories and plant trees in the Social Garden, popular posts or frequent contributors might dominate the physical display, while quieter students or newer contributions could easily get buried. This might lead to a few loud or popular voices dominating the screen, discouraging diverse stories and making new or hesitant contributors feel ignored because their posts never get seen. It also may cause them to lose motivation to engage when only high-traffic content gets spotlighted.
+
+#### Design responsibilities
+
+* Implement a balanced display algorithm that mixes recent submissions with random older ones.
+* Keep all garden trees and story cards at uniform base sizes so no single user dominates the space.
+* Add a simple filter tab so visitors can browse "Recent Stories" alongside "Featured Stories".
+* Set a reasonable posting cooldown to stop single users from flooding the feed.
+
+#### Intended safeguard
+
+* Rotate stories on a balanced schedule rather than ranking them only by likes or clicks.
+* Give equal visual weight to every student contribution in the virtual garden.
+* Feature a mix of recent posts and archived stories on the main screen.
+
+---
+
 ## 6. Ethical Commitments
 
 Based on the risks identified above, the design team commits to the following principles:
@@ -429,6 +450,8 @@ The following questions must be answered before a fully working public installat
 - How will the system behave during a power, network or hardware failure?
 - Who will maintain the installation after the project team is no longer present?
 - How will the project measure whether it supports belonging without creating pressure or exclusion?
+- How does the system ensure fair visibility between popular stories and quieter contributors as the community and content scale up?
+- How will discussions around contentious topics (such as campus politics, student protests) be moderated to prevent targeted harassment and collective bullying while preserving open dialogue?
 
 ---
 
@@ -453,5 +476,10 @@ These sources inform the ethical review. They are guidance for design decisions,
 - Weld, G. C., Leibmann, L., Zhang, A. X., & Althoff, T. (2025). [Perceptions of Moderators as a Large-Scale Measure of Online Community Governance](https://doi.org/10.1145/3757644). *Proceedings of the ACM on Human-Computer Interaction, 9*(7). Relevant to the fact that moderation and governance need to fit the specific community.
 - Frith, J., & Richter, J. (2021). [Building participatory counternarratives: Pedagogical interventions through digital placemaking](https://doi.org/10.1177/1354856521991956). *Convergence, 27*(3), 696–710. Relevant to representing place histories through multiple voices rather than relying on a single official narrative.
 - Dias-Broens, A. S., Meeuwisse, M., & Severiens, S. (2024). [The definition and measurement of sense of belonging in higher education](https://doi.org/10.1016/j.edurev.2024.100622). *Educational Research Review, 45*, 100622. Helps frame belonging as a complex outcome that should be evaluated rather than assumed.
+- O'Hara, K., Perry, M., Churchill, E., & Russell, D. (Eds.). (2004). [Public and Situated Displays: Social and Interactional Aspects of Shared Display Technologies](https://dl.acm.org/doi/10.5555/2073744). Kluwer Academic Publishers. Explains how shared screens in public spaces mediate people's chance encounters and social interactions.
+- Memarovic, N., Langheinrich, M., Alt, F., Elhart, I., Hosio, S., & Rubegni, E. (2012). [Using public displays to stimulate passive engagement, active engagement, and social interaction in public spaces](https://dl.acm.org/doi/10.1145/2421076.2421086). In Proceedings of the 4th ACM SIGCHI Symposium on Engineering Interactive Computing Systems (EICS). Interaction stage theory and place attachment research on transforming passive observers into active participants through public displays.
+- Dourish, P. (2001). [Where the Action Is: The Foundations of Embodied Interaction](https://dl.acm.org/doi/book/10.5555/513034). MIT Press. Provides the HCI philosophical rationale for combining the campus space with a digital story through a physical book format (tangible/embodied interaction)
+- Antin, J., & Cheshire, C. (2010). [Readers are not free-riders: reading as a form of participation on Wikipedia](https://dl.acm.org/doi/10.1145/1718918.1718942). In Proceedings of the 2010 ACM conference on Computer supported cooperative work (CSCW). Can be used to explain that even if not all users write, the act of reading itself constitutes meaningful social engagement with the garden ecosystem.
+- Celise, L. E., Straszak, D., & Vishnoi, N. K. (2019). [Controlling polarization in recommendation systems: An algorithmic framework](https://dl.acm.org/doi/10.1145/3287560.3287601). In Proceedings of the Conference on Fairness, Accountability, and Transparency (ACM FAT*/FAccT). Relevant to the algorithm principles for mitigating the issue of only certain popular posts being repeatedly displayed and ensuring a balanced exposure of stories from diverse perspectives
 
 The Ethical Disclaimer method treats ethics as a living document that should be revisited as the design becomes more concrete. This page should be updated after further physical prototyping, Social Garden testing, content review and stakeholder feedback.

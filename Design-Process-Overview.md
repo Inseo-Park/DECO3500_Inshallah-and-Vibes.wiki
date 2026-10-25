@@ -64,7 +64,7 @@ The [16 September interaction log](https://github.com/Inseo-Park/DECO3500_Inshal
 Cardboard, a tablet and Wizard-of-Oz facilitation let us explore scale, viewing angle and public comfort before automating the object. [Interview feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/interview-quotes.md) described feeling watched in larger installations and wanting quick photo or voice contributions. We moved towards a small book beside familiar seating, keeping exploration voluntary and less conspicuous.
 
 <figure style="margin: 16px 0 20px; text-align: center; break-inside: avoid; page-break-inside: avoid;">
-  <img src="docs/process/week-09/images/wizard-of-oz-testing.png" alt="Outdoor Wizard-of-Oz testing" width="180" height="320" style="display: block; width: auto; height: 320px; max-width: 100%; margin: 0 auto; object-fit: contain; image-orientation: from-image;">
+  <img src="[docs/process/week-09/images/wizard-of-oz-testing.png](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/images/wizard-of-oz-testing.png)" alt="Outdoor Wizard-of-Oz testing" width="180" height="320" style="display: block; width: auto; height: 320px; max-width: 100%; margin: 0 auto; object-fit: contain; image-orientation: from-image;">
   <figcaption style="margin-top: 8px; font-size: 0.9em; line-height: 1.4; font-style: italic;">Figure 2. Outdoor testing explored the book's approachability and screen placement.</figcaption>
 </figure>
 

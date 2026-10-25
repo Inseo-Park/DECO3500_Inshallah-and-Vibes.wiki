@@ -21,13 +21,16 @@ DECO3500 Social & Mobile Computing · Semester 2, 2026
 
 ## Prototype and access instructions
 
-Download or clone the [repository](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes), then run the [current prototype](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype) from its root with Node.js:
+1. Clone this GitHub repository to your computer.
+2. Open the `prototype` folder, then double-click `index.html` to open it in your browser.
+3. The page displays two installations: **The UQ Lakes** and **The Great Court**. Click whichever location you want to try.
+4. In that location's folder (`ECHO-lakes` or `ECHO-court`), click `index.html` to open the prototype for that location.
 
-```sh
-node prototype/relay.js
-```
+No installation or terminal commands are needed. If choosing a location opens its prototype directly, you can skip the last step.
 
-Open **http://localhost:8787/** and choose UQ Lakes or Great Court. No package installation or build is required. Create an ECHO ID or choose **Show me a full profile** for the example profile; no account or password is needed. Explore Discover UQ, leave an Echo and find it through My tree. For linked conversation, open both locations with different IDs. The [prototype guide](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/prototype-guide.md) covers two-device setup, offline previews and implementation limits.
+Create an ECHO ID, or choose **Show me a full profile** to try the example `LAKEWALKER-07` profile. No account or password is needed.
+
+For optional live linking between two devices and further usage details, see the [prototype guide](docs/prototype-guide.md).
 
 ## Summary
 

@@ -38,7 +38,7 @@ Our aim is to help students, especially new and international students, and peop
 
 ### Downloading the digital prototype
 
-1. Open the [ECHO prototype archive](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/archive/prototypes).
+1. Open the [ECHO prototype folder](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype).
 2. Download the prototype ZIP file from GitHub.
 3. Extract the ZIP file and locate the main prototype file.
 4. Open it in a modern browser such as Google Chrome, following any instructions included in the folder.

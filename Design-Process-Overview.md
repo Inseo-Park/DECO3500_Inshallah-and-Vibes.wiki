@@ -1,381 +1,100 @@
 # ECHO: Design Process Overview
 
-> **ECHO: Discover a story. Leave something behind.**  
-> **DECO3500 Social & Mobile Computing: Semester 2, 2026**
+**Discover a story. Leave something behind.**
 
-ECHO is a place-based storytelling experience that connects UQ's history with the experiences students create today. Small, book-shaped installations are placed in familiar campus locations, while a digital experience lets students discover stories, add to existing threads and connect through a shared, Minecraft-inspired campus world.
+DECO3500 Social & Mobile Computing · Semester 2, 2026
 
-Our aim is to help students, especially new and international students, and people who prefer lower-pressure ways of socialising, feel more connected to UQ beyond the classroom. ECHO now brings together two connected digital spaces: **Discover UQ**, where stories are organised into themed threads, and the **UQ Social Garden**, where anonymous contributions grow into a shared campus landscape.
+## Poster and promotional material
 
----
+[Final poster](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/final-poster.pdf) · [Brochure: sheet 1](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/brochure-a4-01.pdf) · [Brochure: sheet 2](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/brochure-a4-02.pdf)
 
-## Project Links
+## Prototype and access instructions
 
-> **Image note:** Supporting images use the current filenames in `docs/process/week-09/images/` and the Week 9 folder. The links below use raw GitHub URLs for the Wiki.
+Download or clone the [repository](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes), then run the [current prototype](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype) from its root with Node.js:
 
-- [Poster and promotional material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/exhibition)
-- [Digital prototype: ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype)
-- [GitHub repository](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes)
-- [Week 9 stand-up documentation](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/process/week-09)
-- [Research and evaluation overview](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/research-summary.md)
+```sh
+node prototype/relay.js
+```
 
-### Research and user-testing evidence
+Open **http://localhost:8787/** and choose UQ Lakes or Great Court. No package installation or build is required. Create an ECHO ID or choose **Show me a full profile** for the example profile; no account or password is needed. Explore Discover UQ, leave an Echo and find it through My tree. For linked conversation, open both locations with different IDs. The [prototype guide](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/prototype-guide.md) covers two-device setup, offline previews and implementation limits.
 
-| Stage | Supporting repository records |
-|---|---|
-| Initial research interviews | [Interview materials](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/proposal/interviews), [interview questions](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/proposal/interview-questions.md) and [thematic analysis board](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/proposal/interviews/thematic-analysis-board.html). |
-| Early concept exploration and testing | [UQ Stories feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/proposal/feedback/uq-stories), [board-game feedback and response links](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/proposal/feedback/boardgame/prototype-feedback-uq-boardgame.md) and [Weeks 6–8 iteration record](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/weeks-06-08-iterations.pdf). |
-| First digital prototype testing, 16 September 2026 | [Results from 10 sessions](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/echo-sessions.md) and [raw session CSV](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/echo-sessions-raw.csv). |
-| ECHO user-testing interviews | [Individual transcripts](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/process/week-09/interview-transcripts), [compiled interview PDF](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/echo-user-testing-interviews.pdf) and [selected participant quotes](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/interview-quotes.md). |
-| Physical-book and Wizard-of-Oz testing | [Testing transcripts](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/wizard-of-oz-transcripts.pdf) and [separate interaction CSV](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/wizard-of-oz-statistics.csv). |
-| Social Garden prototype comparison, 11 October 2026 | [Feedback and suggestions from four participants](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/evaluation/social-garden-feedback.md). |
+## Summary
 
-> **Prototype note:** ECHO is an evolving proof of concept, not a fully deployed campus service. The book prototype and Arduino-based approach interaction demonstrate the physical entry point; the digital prototype communicates the core experience. The complete seven-location network and all live social behaviours still require ongoing implementation, moderation planning and evaluation before any permanent deployment.
+UQ's history is often overlooked during busy student routines. Our interviews identified curiosity about campus places alongside limited time and opportunities to engage. We focused on students, particularly new and international students, seeking connection beyond classrooms.
 
----
+ECHO combines a small book-shaped installation with two digital spaces. **Discover UQ** organises historical material and student memories into threads; the **UQ Social Garden** represents contributors as trees and contributions as flowers. Students can encounter stories, add perspectives and leave traces for later visitors. This asynchronous exchange connects people through shared places without requiring simultaneous participation. Live conversation between installations extends that social opportunity.
 
-## Prototype Access and Instructions
+Within Discover UQ, students can read, watch or listen, react, reply and add text, photos, audio or video to an existing thread. Reel Mode offers quicker browsing around a selected topic. In the Garden, My tree helps visitors revisit their contributions; each installation opens its own landmark and encourages exploration of other campus sites.
 
-### Downloading the digital prototype
+## Process
 
-1. Open the [ECHO prototype folder](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype).
-2. Download the prototype ZIP file from GitHub.
-3. Extract the ZIP file and locate the main prototype file.
-4. Open it in a modern browser such as Google Chrome, following any instructions included in the folder.
+### Research and concept selection: Weeks 6–7
 
-### Exploring the current concept
+We used interviews, thematic analysis and concept testing to compare a board game, UQ Stories, a scavenger hunt and Story Pods. Games required coordination; scavenging demanded travel; the story feed needed stronger social continuity; large pods risked attracting uncomfortable attention. We combined location-based storytelling with optional participation in ECHO, designed around existing campus breaks. The [iteration deck](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/weeks-06-08-iterations.pdf) records this comparison.
 
-1. Enter ECHO and create an anonymous ID, or use one generated by the experience.
-2. Choose **Discover UQ** or the **UQ Social Garden**.
-3. In Discover UQ, browse themes and story threads; view content as text, audio or video.
-4. Like or comment on contributions, add photos, audio, video or text to a thread, or create a new thread under an existing theme.
-5. Use **Reel Mode** to swipe through content connected to a selected topic or thread.
-6. In the Social Garden, explore your tree, revisit contributions and saved threads, and discover other users' trees and Echoes.
-7. Explore the landmark connected to the current ECHO location. Other landmarks are shown as unavailable from that location, encouraging students to visit another ECHO site to discover its stories.
+Our theoretical grounding connected belonging, relationships and place. Allen et al. (2021) discuss relationships as central to belonging. Chan et al. (2024) connect heritage experiences with place attachment and cultural identity; Peace and Shearer (2017) explore campus identity through layered histories. We translated these ideas into stories tied to familiar places and space for multiple voices. These theories motivated the design; improved belonging remains an outcome to evaluate.
 
-Some cross-location features, such as live user presence, chat and a fully connected seven-location network, remain part of the intended experience and need further implementation and evaluation.
+To keep the design traceable, we linked interview themes to prototype decisions and used each round to answer a different question: initial discovery, physical comfort, then social visibility and navigation. We kept logs, transcripts and comparison notes separate because their samples and methods differ.
 
----
+![Early concept-selection rationale](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/concept-selection-rationale.png)
 
-## 1. Project Overview and Problem Space
+*Figure 1. Early rationale comparing ECHO with alternative concepts.*
 
-UQ has a rich history, but many stories behind its places, people and events go unnoticed in everyday campus life. Our [initial interviews](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/proposal/interviews) and [thematic analysis](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/proposal/interviews/thematic-analysis-board.html) suggested that students can be curious about campus heritage but may not have the time, context or accessible format needed to explore it. New and international students may also be learning how to navigate campus and find a sense of belonging.
+### Discovery before contribution: Week 8
 
-[Secondary research](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/secondary%20research/secondary-research.md) supports this problem space. Belonging is linked to student wellbeing and engagement (Allen et al., 2021), and learning the history of a place can strengthen cultural identity and attachment to it (Chan et al., 2024). Campus history is also often invisible to students, and research suggests it should be told through multiple voices rather than one official story (Peace & Shearer, 2017), ideally through the places people already move through (Fagence, 2017).
-To ground our content in accurate historical knowledge, we [emailed a UQ History convenor](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/secondary%20research/Fw_%20DECO3500%20Student%20Research%20%E2%80%93%20UQ%20History.pdf), who suggested topics to focus on, including student activism, campus culture and the move from Gardens Point to St Lucia, and pointed us to the Fryer Library collection as a source.
+The [16 September interaction log](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/echo-sessions-raw.csv) contains ten sessions: eight began with Listen and four left an Echo. This supported making discovery the entry point, with sharing available afterwards. Five listeners selected video first, while interviews also favoured reading and requested subtitles. We retained media choice and prioritised short, accessible content. Sessions are not confirmed unique participants, and later questions had fewer responses.
 
-Students already have familiar places where they study, relax or spend time between classes. Instead of asking them to attend a separate event or complete a long resource, ECHO brings stories into those existing routines. It connects three things: **the place where a story belongs, the people who contribute to it, and the students who discover it later.** The early concept visualisation in [Figure 1](#figure-1) introduces how this place-based interaction could fit into a campus setting.
+### From pod to book: Week 9
 
-<a id="figure-1"></a>
+Cardboard, a tablet and Wizard-of-Oz facilitation let us explore scale, viewing angle and public comfort before automating the object. [Interview feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/interview-quotes.md) described feeling watched in larger installations and wanting quick photo or voice contributions. We moved towards a small book beside familiar seating, keeping exploration voluntary and less conspicuous.
 
-![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/concept-selection-rationale.png)
+![Outdoor Wizard-of-Oz testing](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/wizard-of-oz-testing.png)
 
-*Figure 1. Early ECHO concept visualisation showing the proposed interaction direction and campus setting.*
+*Figure 2. Outdoor testing explored the book's approachability and screen placement.*
 
----
+### Making participation visible: Week 10
 
-## 2. Design Process Timeline
+Feedback that the experience could remain individual prompted the flower-and-tree model: contributions become visible traces within a shared Garden. In the [four-person garden comparison](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/evaluation/social-garden-feedback.md), participants described easier navigation and less overlap in the Minecraft-style version, supporting further development. Only one explicitly stated an overall preference. Reports of jitter, excessive zoom, unclear maps and difficulty finding contributions identified priorities for refinement. We developed location-specific landmarks, avatars and conversation to connect the Garden with physical ECHO sites.
 
-The project evolved through a sequence of research, prototyping and refinement. The weekly timeline is a quick reference; the sections that follow explain how the evidence led to each change.
+### Physical integration and showcase: Weeks 11–12
 
-| Week | Focus | What changed or was learned |
-|---|---|---|
-| **6–7** | Initial research, four concepts and selection | The team moved from comparing a board game, UQ Stories, a scavenger hunt and Story Pods to a flexible, place-based ECHO concept. |
-| **8** | Digital prototype and first evaluation | Ten logged sessions suggested that discovery was the easiest entry point; contribution worked better as an option after exploration. |
-| **9** | Cardboard book and Wizard-of-Oz testing | Feedback moved the physical direction away from a large pod towards a small book beside familiar seating. |
-| **10** | Social Garden development, third user-testing round and refinement | Four trade-show participants preferred the Minecraft-style Garden; their feedback highlighted navigation, map clarity, interaction stability and richer social actions. |
-| **11** | Arduino and proximity-triggered book mechanism | The team built and tested the sensor setup so the book opens when someone approaches, bringing the physical and digital interaction closer together. |
-| **12** | Final prototype refinement, showcase and documentation | The current prototype, exhibition poster, pamphlet and design evidence were brought together; remaining opportunities were recorded for future work. |
+An Arduino, distance sensor and servo motors added an approach-triggered opening mechanism, revealing the tablet inside. We brought the book, digital experience and promotional material together for exhibition. [Final trade-show feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/exhibition/Tradeshow%20Feedback) valued contextual history, low-pressure interaction and the book as a time capsule. These peer responses indicate conceptual appeal; they do not establish lasting belonging.
 
----
+![Final exhibition book, closed](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-closed-book.jpeg)
 
-## 3. The Design Journey: From Hidden History to a Shared Campus World
+*Figure 3. Closed book at the exhibition.*
 
-### Starting point: comparing concepts and finding the right interaction
+![Final exhibition book, open](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-open-book.jpeg)
 
-During early concept exploration, documented in the [Weeks 6–8 iteration record](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/weeks-06-08-iterations.pdf), the team considered four directions:
+*Figure 4. Open book revealing the digital interface.*
 
-- **UQ Board Game:** made history collaborative, but risked becoming time-consuming or feeling like assigned fun.
-- **UQ Stories:** made location-based history easy to browse, but needed a stronger reason for people to return or add their own perspective.
-- **Scavenger Hunt:** encouraged physical exploration, but required students to travel between locations and could be difficult during short breaks.
-- **Story Pods:** offered a quiet way to listen and share, but a large enclosed structure could feel intimidating or attract unwanted attention.
+### Limitations and next steps
 
-The [early concept feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/proposal/feedback), including the [UQ Stories responses](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/proposal/feedback/uq-stories) and [board-game testing records](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/proposal/feedback/boardgame/prototype-feedback-uq-boardgame.md), helped the team compare these alternatives.
+ECHO remains a proof of concept. Posts and profiles are browser-local; the relay shares live presence and typed chat, but posted Echoes do not synchronise between devices. The interface currently operates in English, and some content is simulated. Two locations demonstrate a proposed wider network.
 
-The team selected ECHO because it could fit into an existing break, work for one person at a time, offer different levels of engagement and let a story continue after its original contributor had left. The first physical direction grew out of the Story Pod / listening-pod idea, but testing showed that the experience needed to feel smaller, more casual and easier to approach. [Figure 2](#figure-2) summarises how themes from early student feedback informed these design decisions.
+Single-session studies and peer feedback cannot establish repeat use or improved belonging. Next steps are a longitudinal pilot with new and international students, navigation testing as the Garden grows, and checks on intended devices. Deployment also requires moderation/reporting, accessible media and controls, weather protection, and appropriate consent and knowledge-holder involvement for First Nations stories.
 
-<a id="figure-2"></a>
+A future evaluation should observe visitors discovering a story, contributing, finding their tree and encountering another person's trace. Record task outcomes, assistance and participant counts separately from session totals, then interview visitors about comfort and connection.
 
-![Design decisions from research](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/research-design-decisions-infographic.png)
+## Who did what
 
-*Figure 2. Summary of themes, evidence and design decisions from early student feedback.*
+All four members contributed to research, concept discussion, evaluation and physical prototyping.
 
-### Prototype 1: test the digital experience before committing to the object
+| Team member | Main contributions |
+| --- | --- |
+| **Itisha Srivastava** | Led and built the digital prototype; developed Discover UQ and the Garden; led book design, testing analysis and Wiki documentation. |
+| **Ishandeep Singh** | Built/tested UQ Stories; analysed the garden comparison; helped construct/test the book; maintained the repository, coordinated tasks and reviewed exhibition materials. |
+| **Keerthana Balamurugan** | Researched/tested concepts; proposed the flower/tree and Minecraft direction; developed Wizard-of-Oz testing and Arduino opening; contributed the poster and brochure. |
+| **Inseo Park** | Designed/tested scavenger-hunt wireframes; fabricated the cardboard housing, integrated the tablet and supported campus evaluation. |
 
-The first digital prototype tested the basic journey: enter ECHO, choose to discover or share, select a category, experience a story and optionally leave an Echo. It offered text, audio and video so the team could learn whether students wanted one format or a choice.
+## Supplementary documentation
 
-The [first logged test](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/echo-sessions.md) took place on **16 September 2026** and recorded **10 sessions**, documented in the [raw session CSV](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/echo-sessions-raw.csv):
+[Research and evidence register](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/research-summary.md) · [Detailed iterations](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/iterations.md) · [Full contribution statements](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/team-contributions.md) · [Ethics](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/wiki/ethical-considerations.md)
 
-- **8/10** sessions chose Listen & Discover first.
-- **4/10** sessions left an Echo, although only **2** began by choosing Share.
-- **5/8** sessions that started with listening chose video first.
-- The poster synthesis recorded that all users who reacted to content described their reaction as **“Curious.”**
+## References
 
-The key insight was that discovery was the more natural first step. The experience should not ask someone to contribute before they have found something meaningful. This led to a discovery-first journey, with contribution as an optional next action.
+Allen, K.-A., Slaten, C. D., Arslan, G., Roffey, S., Craig, H., & Vella-Brodrick, D. A. (2021). School belonging: The importance of student and teacher relationships. In M. L. Kern & M. L. Wehmeyer (Eds.), *The Palgrave handbook of positive education* (pp. 525–550). Palgrave Macmillan. [https://doi.org/10.1007/978-3-030-64537-3_21](https://doi.org/10.1007/978-3-030-64537-3_21)
 
-### Prototype 2: use the physical book to test comfort, scale and approachability
+Chan, S. H. G., Lee, W. H. H., Tang, B. M., & Chen, Z. (2024). Legacy of culture heritage building revitalization: Place attachment and culture identity. *Frontiers in Psychology, 14*, 1314223. [https://doi.org/10.3389/fpsyg.2023.1314223](https://doi.org/10.3389/fpsyg.2023.1314223)
 
-The next round used a cardboard book, a printed cover and a tablet to simulate the installation through a Wizard-of-Oz setup. Supporting records include the [physical-book testing transcripts](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/wizard-of-oz-transcripts.pdf) and a [separate interaction CSV](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/wizard-of-oz-statistics.csv). This let the team evaluate scale, screen placement, viewing angle and interaction in a public campus setting before automating the mechanism. [Figure 3](#figure-3) and [Figure 4](#figure-4) document students interacting with the prototype and discussing the experience in that setting.
-
-The [ECHO user-testing interviews](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/process/week-09/interview-transcripts) and [selected participant quotes](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/interview-quotes.md) showed that a large, show-like installation could make users feel exposed. One participant said the larger concept felt like “I'm sitting in front of everyone,” while a different participant wanted a very quick way to contribute because they were between classes and did not have much “thought power.” Another liked “the aspect of leaving something to the next person.” Students also noticed overlooked campus details, including native berries and plants in a garden.
-
-These findings drove the move from a larger pod to a **small book beside existing seating**. The book is closed when idle and opens when someone approaches; the screen inside becomes the main storytelling interface. The intended interaction is an invitation, not a public performance. [Figure 5](#figure-5) illustrates the updated physical design direction following this evaluation.
-
-<a id="figure-3"></a>
-
-![User testing in a campus setting](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/campus-user-testing-tablet-on-lawn.jpeg)
-
-*Figure 3. User evaluation of the ECHO prototype in an outdoor campus setting.*
-
-<a id="figure-4"></a>
-
-![Additional user testing](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/campus-user-testing-group-discussion.jpeg)
-
-*Figure 4. Students interacting with the prototype and discussing the experience.*
-
-<a id="figure-5"></a>
-
-![Updated physical design direction](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/research-design-decisions-flowchart.png)
-
-*Figure 5. Updated ECHO design direction following the physical concept evaluation.*
-
-[Figure 6](#figure-6) documents the Wizard-of-Oz prototype being used outdoors. The open view in [Figure 7](#figure-7) shows how the tablet fits inside the book, while the closed view in [Figure 8](#figure-8) shows the exterior presented before an interaction begins. Together, these views document the physical form used to explore approachability and screen placement.
-
-<a id="figure-6"></a>
-
-![User interacting with the ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/wizard-of-oz-testing.png)
-
-*Figure 6. User interacting with the ECHO Wizard-of-Oz prototype in an outdoor campus setting.*
-
-<a id="figure-7"></a>
-
-![Open ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-prototype-decorated-open.jpeg)
-
-*Figure 7. Open ECHO prototype showing the printed book cover, tablet interface and physical structure.*
-
-<a id="figure-8"></a>
-
-![Closed ECHO physical prototype](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-prototype-decorated-closed.jpeg)
-
-*Figure 8. Closed ECHO prototype showing the book-inspired exterior and physical form.*
-
-### The next design question: how can individual traces become social?
-
-The early experience could let a student leave a contribution, but the team felt that comments and individual posts alone did not make the wider social experience visible. This led to the **UQ Social Garden**, developed alongside Discover UQ rather than as a separate unrelated app.
-
-**Discover UQ** became the content and conversation layer. It uses horizontal themes and threaded content, including student protests and political history, people who came before us, First Nations histories, art, food and restaurants, campus culture and other UQ experiences. Curated stories sit alongside user-created threads. Students can watch, listen or read; like or comment on contributions; add photos, audio, video or text; and create new threads under an existing theme. A thread about Vietnam War-era student activism, for example, can hold historical material and continue with students' perspectives, images or related stories.
-
-**Reel Mode** offers a quicker way to browse content associated with a selected topic or thread. It is intended as an easier entry point during a short break, while keeping content tied to a subject rather than making the experience a random feed.
-
-**The UQ Social Garden** makes the social layer visible. Each anonymous user is represented by a character and has a tree; every Echo, thread or contribution grows into a flower on that tree. Users can revisit their contributions and saved threads, explore other people's trees and discover the stories they have left behind. The map is tied to physical locations: the landmark for the current ECHO site is open, while other landmarks are covered or unavailable until a student visits the corresponding location. This makes the Garden both a record of participation and a reason to explore other parts of UQ.
-
-The concept also includes live avatars representing users at other ECHO locations, with options to visit trees, use quick actions and chat or form groups. These cross-location interactions are part of the intended social experience and require further implementation and evaluation before being treated as a validated outcome. [Figure 9](#figure-9) illustrates the relationship between the physical installation and its digital storytelling interface, which provides the foundation for the expanded social experience.
-
-<a id="figure-9"></a>
-
-![Prototype and installation relationship](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-installation-concept-render.png)
-
-*Figure 9. Concept direction showing the relationship between the physical installation and the digital storytelling experience.*
-
-### Prototype 3: trade-show feedback refined the Social Garden (Week 10)
-
-A [third round of feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/evaluation/social-garden-feedback.md) evaluated the Social Garden direction with **four participants**. The clearest result was that **4/4 participants preferred the Minecraft-style Social Garden** over the alternative version, describing it as easier to understand, less confusing and more engaging.
-
-The feedback sheets in [Figure 10](#figure-10) and [Figure 11](#figure-11) record the issues and suggestions from this round. [Figure 10](#figure-10), page 1 of 2, focuses on the preferred prototype direction, navigation, map discoverability and interaction quality; [Figure 11](#figure-11), page 2 of 2, extends the feedback to social interaction, world-building, accessibility and inclusion. The main themes were:
-
-- **Navigation and onboarding:** users asked for click-through steps instead of a timer, a clearer back button and a more visible home button.
-- **Orientation and discoverability:** participants wanted a campus map, a clear current-location cue, better search/discovery tools and a shortcut back to their own tree or previous contributions.
-- **Interaction quality:** feedback identified zoom lag, tree movement/jitter and blank comment areas opening unexpectedly as issues to fix.
-- **Social connection:** participants suggested Q&A, polls, reply notifications and ways to add friends or message one another.
-- **Garden world-building:** suggestions included an island that expands as the community grows, prompt-based animals, trees that show growth over time and clearer labels for key objects.
-- **Accessibility and inclusion:** participants liked the language option and asked for clearer photo/voice controls, visible moderation or censorship safeguards, improved colour clarity and consideration of weather protection for the physical installation.
-
-This round strengthened the Minecraft-style Garden as the main direction and created a clearer refinement list. Navigation, location cues, interaction stability and contribution visibility were treated as immediate design priorities. Ideas such as polls, Q&A and more elaborate garden personalisation remain opportunities for continued iteration rather than being presented as validated final features.
-
-<a id="figure-10"></a>
-
-![Round 3 Social Garden feedback, page 1 of 2: prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/social-garden-feedback-page-1.jpeg)
-
-*Figure 10. Trade-show feedback, page 1 of 2: feedback from four participants showing the preferred Garden direction and the main interface issues identified.*
-
-<a id="figure-11"></a>
-
-![Round 3 Social Garden feedback, page 2 of 2: collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/social-garden-feedback-page-2.jpeg)
-
-*Figure 11. Trade-show feedback, page 2 of 2: further feedback on social interaction, world-building, accessibility and inclusion from the same evaluation round.*
-
-### Prototype 4: connecting the physical book to the interaction (Week 11)
-
-The team then developed the Arduino-based physical interaction. A proximity sensor detects when someone comes close to the book and triggers the opening mechanism, revealing the screen inside. This moves the book beyond the earlier Wizard-of-Oz simulation and makes the relationship between approach, opening and digital discovery tangible.
-
-The work focused on getting the sensing and opening interaction to operate as part of the prototype and refining how the physical object, screen and user journey fit together. It is a working prototype interaction, not yet a weatherproof, permanent campus installation. The front view in [Figure 12](#figure-12) and side view in [Figure 13](#figure-13) show the tablet enclosure and viewing angle considered when integrating the physical object with the screen-based experience.
-
-<a id="figure-12"></a>
-
-![Physical prototype front view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-prototype-open-front.jpeg)
-
-*Figure 12. Book prototype with the tablet integrated into the physical enclosure.*
-
-<a id="figure-13"></a>
-
-![Physical prototype side view](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/book-prototype-open-side.jpeg)
-
-*Figure 13. Side view showing the physical structure and viewing angle.*
-
-### Final integration and showcase (Week 12)
-
-The final stage brought the physical book, digital experience, Social Garden direction and exhibition communication together. The A2 poster and exhibition pamphlet explain the problem, target audience, research insights, solutions, ethics and future opportunities as one design story. [Figure 14](#figure-14) documents the closed book and tabletop presentation at the exhibition. [Figure 15](#figure-15) shows the book open with the tablet interface revealed, making the transition from exterior object to digital interaction visible. The prototype remains an evolving proof of concept; the wider network and some live social features need further testing and implementation.
-
-<a id="figure-14"></a>
-
-![Final ECHO book prototype displayed closed, showing the exterior cover](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-closed-book.jpeg)
-
-*Figure 14. Final ECHO book displayed closed during the exhibition, showing the exterior and tabletop presentation.*
-
-<a id="figure-15"></a>
-
-![Final ECHO book prototype displayed open, showing the tablet interface](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-open-book.jpeg)
-
-*Figure 15. Final ECHO book displayed open during the exhibition, showing the interface integrated into the book.*
-
----
-
-## 4. User Research, Thematic Analysis and Design Insights
-
-The rounds addressed different questions, so their samples should not be combined as if they were a single study. The [research evidence register](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/research-summary.md#evidence-register) identifies the records and context for each stage. The table below brings together the early design synthesis in [Figure 2](#figure-2), the physical evaluation documented in [Figure 3](#figure-3), [Figure 4](#figure-4) and [Figure 6](#figure-6), and the later Social Garden feedback in [Figure 10](#figure-10) and [Figure 11](#figure-11).
-
-| Theme from research and testing | Evidence / observation | Design insight and response |
-|---|---|---|
-| **Curiosity is present, but history is easy to miss** | The [initial interview analysis](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/proposal/interviews/alex/interview-analysis.md) records one interviewee saying, “Sometimes I do look up and think about the history, but I'm usually too busy.” | Put short, location-linked stories into the spaces students already use, with deeper content available by choice. |
-| **Stories can help a place feel like home** | The [thematic analysis board](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/proposal/interviews/thematic-analysis-board.html) records a first-semester international student saying that understanding a place's story gives “a sense of home and comfort in it.” | Connect the university's past with current students' experiences, not only formal historical facts. |
-| **People have different amounts of time and different media needs** | The [first prototype round](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/echo-sessions.md) favoured discovery; [physical testing](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/wizard-of-oz-transcripts.pdf) suggested quick contributions such as a photo or voice note. One participant needed subtitles to engage with video. | Make discovery the default entry point; support text, audio, video, subtitles and multiple contribution types. |
-| **Public interaction needs to feel comfortable** | A participant in [interview 2](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/process/week-09/interview-transcripts/transcript2.md) felt the larger installation could be embarrassing because it placed them “in front of everyone.” | Use a small, understated book beside seating and allow people to explore or contribute without public performance. |
-| **Stories are stronger when they remain connected to place** | Participants identified familiar hangout spaces and showed interest in stories connected to the exact area where something happened. | Link each ECHO location to its landmark and stories, and use the map to encourage visits to other sites. |
-| **A social layer needs to be visible, understandable and reliable** | In the third round, 4/4 participants preferred the Minecraft-style Social Garden, while the [detailed feedback](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/evaluation/social-garden-feedback.md) identified map, navigation, zoom and comment-panel issues. | Keep the Garden as the main visual direction; improve wayfinding, stability and the visibility of contribution and reply options. |
-
-The A2 poster also summarises the broader research as **67% showing interest in UQ history, culture or architecture** and **75% identifying regular campus hangout spots** such as UQ Lakes and the Great Court. These are the team's [poster-synthesis figures](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/final-poster.pdf) and should be read alongside the [underlying interview materials](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/proposal/interviews), not as representative campus-wide statistics.
-
----
-
-## 5. The Current ECHO Experience
-
-### Physical installation
-
-The physical installation is a compact, book-shaped object placed beside familiar campus seating and locations such as UQ Lakes or the Great Court. When a person approaches, the proximity sensor triggers the book to open and reveal the interface. The screen is the main interaction point; the physical book provides a recognisable, place-based invitation to explore. The exhibition views in [Figure 14](#figure-14) and [Figure 15](#figure-15) show the closed and open presentation of this book-shaped interface.
-
-### Discover UQ
-
-Discover UQ is the content and conversation layer. Themes organise curated history and community stories. Within a thread, students can view content, react, comment or add a photo, audio clip, video or text contribution. New threads can be created under existing themes, so topics can continue beyond the original curated story. Reel Mode gives users a faster way to browse content linked to a subject or thread.
-
-### UQ Social Garden
-
-The Social Garden is the shared social and spatial layer. An anonymous ID gives each user a character and a tree; each contribution grows into a flower. Users can revisit their own Echoes and saved threads, discover others' contributions and see how many individual traces make up a shared campus world. The location-specific map connects this digital landscape back to the real campus: each physical ECHO opens the stories of its own landmark and encourages students to visit another ECHO location to explore further.
-
-Together, the parts work as one experience: **the book invites discovery; Discover UQ provides the stories; threads let stories continue; and the Social Garden makes those contributions visible as a growing community.**
-
----
-
-## 6.Final Trade Show Feedback: Did ECHO Solve the Problem?
-
-**Initial problem:** UQ's stories go unnoticed because students are busy or lack an accessible format, and new and international students may struggle to feel connected beyond class.
-
-### What we solved (concept level)
-
-| Problem need | What reviewers said | Result |
-|---|---|---|
-| Make history noticeable | ECHO makes history more engaging and personal than reading, and the books sit in context-rich spots like UQ Lakes | Solved |
-| Lower-pressure connection | Asynchronous interaction means no need to be online together, and it helps shy people connect | Solved |
-| Emotional attachment to place | The book works like a time capsule preserving everyone's traces | Solved |
-| Research-led design | Reviewers saw the link from research to design: small book form, and 4/4 testers preferring the Minecraft-style Garden | Solved |
-
-Reviewers were fellow students, not our target users. This is strong evidence that the concept works as designed, but not yet that it improves belonging.
-
-### What is left, and our plan
-
-| Gap | Why it is open | Plan |
-|---|---|---|
-| **Belonging** | Not tested, since it needs long-term, repeated use and our rounds were single-session | Run a longitudinal pilot with new and international students, measuring belonging before and after |
-| **Sustained use** | We can't yet tell whether students return, which also needs multiple uses over time | Track repeat visits, and add reasons to return (reply notifications, Q&A, polls, growing trees) |
-| **Scale** | The Garden hasn't been tested with a crowd. We already have a shortcut to your own tree, map cues and search, but they may not be intuitive enough with many trees and echoes | Make navigation and wayfinding more intuitive, test them with many users at once, and refine how contributions are surfaced as the Garden grows |
-| **Safety** | Anonymous IDs protect identity, but they don't stop inappropriate content or behaviour in a public social layer | Add content moderation and reporting, tested before any permanent deployment |
-
-**Conclusion:** ECHO is understood, valued and seen as distinctive. What remains is evidence of lasting outcomes: belonging, repeat use, scale and safety.
-
----
-
-## 7.Ethics and Future Development
-
-### Ethics
-
-- **Privacy:** Use anonymous IDs and avoid collecting real names or unnecessary personal data.
-- **Consent:** Participation is voluntary; users choose what to view and contribute.
-- **Moderation and safety:** Anonymous IDs protect identity, but they do not stop inappropriate content or behaviour in a public social layer. Trade show reviewers raised the risk of misuse at a public installation, so stories, comments and chats need clear moderation and reporting processes, tested before any permanent deployment. We will moderate content rather than restrict access, so ECHO stays open and anonymous.
-- **First Nations rights and representation:** Include First Nations histories respectfully, with attention to cultural protocols, ownership, consent, privacy and authenticity. Stories should be developed with appropriate knowledge holders rather than treating cultural knowledge as unrestricted material.
-- **Access and safety:** Provide multilingual options, subtitles, readable controls, comfortable reach and a clear way to end an interaction. Plan for weather protection and the safety of a public installation.
-- **Evaluation ethics:** Our trade show reviewers were fellow students, not our target users. Future testing with new and international students will need informed consent, voluntary participation and privacy-respecting data collection.
-
-### Future opportunities
-
-- **A living campus archive:** Preserve UQ's history alongside memories and experiences contributed by each new generation. Trade show reviewers valued this, comparing the book to a time capsule that keeps everyone's traces.
-- **A campus-wide story network:** Connect the planned ECHO locations into one evolving map of the university's places, people and stories.
-- **Belonging beyond classrooms:** Help new students discover shared experiences and develop stronger connections with UQ. Reviewers saw this potential, but belonging is not yet tested because it needs long-term, repeated use. We plan a longitudinal pilot with new and international students, measuring belonging before and after.
-- **Sustained use:** Study whether students return after a first visit by tracking repeat visits and contributions. We will add reasons to come back, such as reply notifications, Q&A, polls and trees that visibly grow.
-- **A richer social layer:** Evaluate and, where useful, add Q&A, polls, reply notifications, friends or messaging, and more ways for threads to continue.
-- **A clearer, more stable Garden at scale:** We already have a shortcut to your own tree, map cues and search, but they may not be intuitive enough with many trees and echoes. We will make navigation and wayfinding more intuitive, test them with many users at once, and refine how contributions are surfaced as the Garden grows. We will also improve map cues, zoom and comments, make photo and voice contribution controls easier to see, and explore clearer tree growth, labels and prompts.
-- **Trusted moderation:** Develop content moderation and reporting for stories, comments and chats, and test it before any permanent deployment.
-- **History shaped by everyone:** Work with students, staff, archives and First Nations communities to preserve diverse stories accurately and respectfully.
----
-
-## 8. Team Contributions
-
-The project was developed collaboratively by all four team members. Everyone contributed to research, concept discussion, user evaluation and/or the construction and testing of the physical book. **Itisha led and built the digital ECHO prototype; the other team members contributed to the physical book prototype and user-testing process as described below.**
-
-### Itisha Srivastava
-
-I contributed throughout the ECHO design process, beginning with the initial pod/ear concept for listening to and sharing stories about UQ, and taking part in the analysis of the four proposed ideas before the team selected ECHO. I created and built the digital ECHO prototype, including its interface, storyboard and main interaction flow, and developed the concept further into the Discover UQ and Social Garden experience. I also led the design and creation of the book-shaped physical prototype, working with my teammates on the cardboard construction, tablet placement and testing. I was involved in conducting user testing and analysing findings from all four participants to identify key insights and areas for improvement. I also documented the design decisions, evaluation findings and updated concept in the project Wiki.
-
-### Ishandeep Singh
-
-I contributed to user research, ideation, prototyping, user testing and project coordination throughout ECHO. I helped prepare the initial interview questions, created the low-fidelity UQ Stories prototype and tested it with three students, documenting their feedback in the repository. I also contributed to comparing our initial concepts and selecting ECHO as the final direction. After receiving feedback that the experience needed stronger social interaction, I raised concerns about activities that could still be completed individually and explored a two-person painting and memory-sharing concept involving shared contributions and commenting.
-
-I gathered and analysed feedback from four participants comparing the realistic-tree and Minecraft-style Social Gardens. I documented their experiences and suggestions, identifying improvements to onboarding, navigation, finding previous contributions, maps, notifications and social interaction. I shared these findings with the team to inform further refinement and suggested a tutorial to explain how users could interact across book locations. I also contributed to constructing and testing the physical book prototype, reviewed later digital versions, investigated missing contribution flowers and checked that live conversation worked between locations. For the exhibition, I helped review and update the poster and organise the supporting materials.
-
-Throughout the project, I maintained and organised the GitHub repository, bringing together interview transcripts, thematic analysis, secondary research, prototype versions, testing evidence and exhibition materials. I updated the README and prototype instructions, corrected documentation and image links, and made the project easier for teaching staff to navigate. I created and managed GitHub issues, assigned tasks, tracked progress and followed up on work covering prototyping, testing, the physical installation, presentation materials and final documentation. I communicated with teammates during studio sessions and through Discord to coordinate work and keep everyone informed about tasks and changes.
-
-### Keerthana Balamurugan
-
-I contributed to user research, ideation, interaction design, prototyping and user testing. I interviewed UQ students and alumni about their engagement with UQ history, then analysed the findings with my teammates using affinity mapping to identify key themes and user needs. I proposed 6–10 concepts, including the UQ board game, and tested ideas through user interviews. After selecting ECHO as our final concept, I helped develop the interaction flow, book-based interface and user experience. I conducted two rounds of user testing with around 10 participants, analysing whether the interface was understandable and whether the physical book prototype and interaction made sense to users. I used these findings to inform design iterations, developed the Wizard-of-Oz prototype approach for our demo and helped construct the physical cardboard book installation alongside my teammates. Itisha built the main digital prototype, while I contributed to the interaction design, testing and refinement of the experience.After receiving feedback that our interaction was not social or engaging enough, I suggested visualising social interactions by adding a flower to a user's tree whenever they shared something meaningful on the platform. Building on this idea, I proposed a Minecraft-themed forest to make the experience more fun, visually engaging, and easier to track contributions. I also helped conduct user testing to gather feedback on the concept. For the physical prototype, I developed the hardware interaction that allowed the book to "magically" open when someone approached it, using an Arduino, servo motors, and a distance sensor. For the final tradeshow, I contributed to designing the poster and created the brochure to showcase our project.
-
-### Inseo Park
-
-Throughout the ECHO project, my key contributions were design ideation, prototyping, physical fabrication and user testing. After brainstorming concepts with my team in Figma, I designed low-fidelity wireframes for a mobile scavenger-hunt app that guided users across the UQ campus to learn about historical figures, artefacts and architecture. I mapped the user flows and conducted initial usability testing to gather feedback. Once our history-storytelling direction was finalised, I fabricated a book-style physical housing for ECHO using cardboard in the GP South workshop and helped integrate the tablet into the custom enclosure to demonstrate how the physical form and digital experience would work together. I also contributed to the construction and further on-campus testing of the book prototype, helping evaluate student interactions and collect qualitative feedback.
-
----
-
-## 9. Final Reflection
-
-ECHO developed through repeated cycles of observation, prototyping, testing and refinement. The initial idea focused on helping students encounter hidden campus history. User testing changed the physical form from a larger pod to a small book, showed that discovery should come before contribution, and highlighted the need for choices in media, time and privacy. The Social Garden then made the social side of ECHO visible: every contribution becomes a trace that can be revisited and connected to others.
-
-The later testing supported the Minecraft-style Garden while surfacing concrete needs around navigation, map clarity, stability, accessibility and social participation. The Arduino-based proximity interaction brings the physical book closer to the digital experience by opening the book when someone approaches. ECHO is now a connected concept with a working physical interaction and an evolving digital prototype. The next step is to continue testing the Social Garden, improve the remaining interface issues and evaluate how ECHO could become an approachable, respectful part of everyday campus life.
-
-## 10. References
-
-Allen, K.-A., Slaten, C. D., Arslan, G., Roffey, S., Craig, H., & Vella-Brodrick, D. A. (2021). School belonging: The importance of student and teacher relationships. In M. L. Kern & M. L. Wehmeyer (Eds.), *The Palgrave handbook of positive education* (pp. 525–550). Palgrave Macmillan. https://doi.org/10.1007/978-3-030-64537-3_21
-
-Chan, S. H. G., Lee, W. H. H., Tang, B. M., & Chen, Z. (2024). Legacy of culture heritage building revitalization: Place attachment and culture identity. *Frontiers in Psychology, 14*, 1314223. https://doi.org/10.3389/fpsyg.2023.1314223
-
-Fagence, M. (2017). A heritage 'trailscape': Tracking the exploits of historical figures – an Australian case study. *Journal of Heritage Tourism, 12*(5), 452–462. https://doi.org/10.1080/1743873X.2016.1242593
-
-Fulford, A., & Mahon, Á. (2025). The university as sanctuary: Home and unhomeliness. *Journal of Philosophy of Education, 59*(1), 43–58. https://doi.org/10.1093/jopedu/qhae037
-
-Peace, R., & Shearer, F. (2017). Puke Ahu: Articulating a place-based, university campus identity. *Kōtuitui: New Zealand Journal of Social Sciences Online, 12*(1), 83–94. https://doi.org/10.1080/1177083X.2016.1261909
+Peace, R., & Shearer, F. (2017). Puke Ahu: Articulating a place-based, university campus identity. *Kōtuitui: New Zealand Journal of Social Sciences Online, 12*(1), 83–94. [https://doi.org/10.1080/1177083X.2016.1261909](https://doi.org/10.1080/1177083X.2016.1261909)

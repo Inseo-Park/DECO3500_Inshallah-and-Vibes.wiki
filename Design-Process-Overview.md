@@ -51,6 +51,7 @@ Some cross-location features—such as live user presence, chat and a fully conn
 UQ has a rich history, but many stories behind its places, people and events go unnoticed in everyday campus life. Our interviews suggested that students can be curious about campus heritage but may not have the time, context or accessible format needed to explore it. New and international students may also be learning how to navigate campus and find a sense of belonging.
 
 Secondary research supports this problem space. Belonging is linked to student wellbeing and engagement (Allen et al., 2021), and learning the history of a place can strengthen cultural identity and attachment to it (Chan et al., 2024). Campus history is also often invisible to students, and research suggests it should be told through multiple voices rather than one official story (Peace & Shearer, 2017), ideally through the places people already move through (Fagence, 2017).
+To ground our content in accurate historical knowledge, we emailed a UQ History convenor, who suggested topics to focus on, including student activism, campus culture and the move from Gardens Point to St Lucia, and pointed us to the Fryer Library collection as a source.
 
 Students already have familiar places where they study, relax or spend time between classes. Instead of asking them to attend a separate event or complete a long resource, ECHO brings stories into those existing routines. It connects three things: **the place where a story belongs, the people who contribute to it, and the students who discover it later.**
 

@@ -11,7 +11,7 @@ Our aim is to help students—especially new and international students, and peo
 
 ## Project Links
 
-> **Image note:** Existing image links in this page have been retained. Two images documenting the latest Social Garden feedback are included in the update package and should be uploaded to `docs/evaluation/images/` in the repository before the page is saved, so those new embeds display correctly.
+> **Image note:** Existing process photographs remain in `docs/process/week-09/images/`. The newer Social Garden feedback sheets, `02-design-decisions.png`, and the final exhibition photographs are linked from `docs/process/week-09/` (the folder root). Upload the assets from the accompanying package to those exact locations and commit them to `main` before expecting the Wiki embeds to display.
 
 - [Poster and promotional material](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/docs/exhibition)
 - [Digital prototype — ECHO](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/tree/main/prototype)
@@ -86,7 +86,7 @@ During early concept exploration, the team considered four directions:
 
 The team selected ECHO because it could fit into an existing break, work for one person at a time, offer different levels of engagement and let a story continue after its original contributor had left. The first physical direction grew out of the Story Pod / listening-pod idea, but testing showed that the experience needed to feel smaller, more casual and easier to approach.
 
-![Design decisions from research](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/02-design-decisions.png)
+![Design decisions from research](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/02-design-decisions.png)
 
 *Figure 2. Summary of themes, evidence and design decisions from early student feedback.*
 
@@ -166,11 +166,11 @@ The feedback also surfaced practical issues and opportunities:
 
 This round strengthened the Minecraft-style Garden as the main direction and created a clearer refinement list. Navigation, location cues, interaction stability and contribution visibility were treated as immediate design priorities. Ideas such as polls, Q&A and more elaborate garden personalisation remain opportunities for continued iteration rather than being presented as validated final features.
 
-![Round 3 Social Garden feedback — prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/round-3-social-garden-feedback-1.jpeg)
+![Round 3 Social Garden feedback — prototype direction, navigation, map discoverability and interaction quality](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-1.jpeg)
 
 *Figure 10. Trade-show feedback from four participants, showing the preferred Garden direction and the main interface issues identified.*
 
-![Round 3 Social Garden feedback — collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/round-3-social-garden-feedback-2.jpeg)
+![Round 3 Social Garden feedback — collaboration, world-building, accessibility and inclusion](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/round-3-social-garden-feedback-2.jpeg)
 
 *Figure 11. Further feedback themes and design recommendations from the same evaluation round.*
 
@@ -192,13 +192,13 @@ The work focused on getting the sensing and opening interaction to operate as pa
 
 The final stage brought the physical book, digital experience, Social Garden direction and exhibition communication together. The A2 poster and exhibition pamphlet explain the problem, target audience, research insights, solutions, ethics and future opportunities as one design story. The photos below document the final book-style prototype as displayed for demonstration, including the closed exterior and the open interface. The prototype remains an evolving proof of concept; the wider network and some live social features need further testing and implementation.
 
-![Final ECHO book prototype displayed closed, showing the exterior cover](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/final-book-closed-exterior.jpeg)
+![Final ECHO book prototype displayed closed, showing the exterior cover](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-closed-book.jpeg)
 
-*Figure 14. Final book-style prototype in its closed display state.*
+*Figure 14. Final ECHO book displayed closed during the exhibition, showing the exterior and tabletop presentation.*
 
-![Final ECHO book prototype displayed open, showing the tablet interface](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/final-book-open-interface.jpeg)
+![Final ECHO book prototype displayed open, showing the tablet interface](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/final-exhibition-open-book.jpeg)
 
-*Figure 15. Open prototype showing the digital interface integrated into the physical book.*
+*Figure 15. Final ECHO book displayed open during the exhibition, showing the interface integrated into the book.*
 
 ---
 

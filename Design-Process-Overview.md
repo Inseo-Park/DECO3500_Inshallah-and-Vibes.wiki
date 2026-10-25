@@ -269,6 +269,9 @@ Discover UQ is the content and conversation layer. Themes organise curated histo
 The Social Garden is the shared social and spatial layer. An anonymous ID gives each user a character and a tree; each contribution grows into a flower. Users can revisit their own Echoes and saved threads, discover others' contributions and see how many individual traces make up a shared campus world. The location-specific map connects this digital landscape back to the real campus: each physical ECHO opens the stories of its own landmark and encourages students to visit another ECHO location to explore further.
 
 Together, the parts work as one experience: **the book invites discovery; Discover UQ provides the stories; threads let stories continue; and the Social Garden makes those contributions visible as a growing community.**
+
+---
+
 ## 6.Trade Show Feedback: Did ECHO Solve the Problem?
 
 **Initial problem:** UQ's stories go unnoticed because students are busy or lack an accessible format, and new and international students may struggle to feel connected beyond class.

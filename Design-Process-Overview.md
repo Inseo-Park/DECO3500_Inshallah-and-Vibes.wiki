@@ -269,7 +269,7 @@ Discover UQ is the content and conversation layer. Themes organise curated histo
 The Social Garden is the shared social and spatial layer. An anonymous ID gives each user a character and a tree; each contribution grows into a flower. Users can revisit their own Echoes and saved threads, discover others' contributions and see how many individual traces make up a shared campus world. The location-specific map connects this digital landscape back to the real campus: each physical ECHO opens the stories of its own landmark and encourages students to visit another ECHO location to explore further.
 
 Together, the parts work as one experience: **the book invites discovery; Discover UQ provides the stories; threads let stories continue; and the Social Garden makes those contributions visible as a growing community.**
-## Trade Show Feedback: Did ECHO Solve the Problem?
+## 6.Trade Show Feedback: Did ECHO Solve the Problem?
 
 **Initial problem:** UQ's stories go unnoticed because students are busy or lack an accessible format, and new and international students may struggle to feel connected beyond class.
 
@@ -297,7 +297,7 @@ Reviewers were fellow students, not our target users. This is strong evidence th
 
 ---
 
-## 6. ## 7. Ethics and Future Development
+## 7.Ethics and Future Development
 
 ### Ethics
 
@@ -320,7 +320,7 @@ Reviewers were fellow students, not our target users. This is strong evidence th
 - **History shaped by everyone:** Work with students, staff, archives and First Nations communities to preserve diverse stories accurately and respectfully.
 ---
 
-## 7. Team Contributions
+## 8. Team Contributions
 
 The project was developed collaboratively by all four team members. Everyone contributed to research, concept discussion, user evaluation and/or the construction and testing of the physical book. **Itisha led and built the digital ECHO prototype; the other team members contributed to the physical book prototype and user-testing process as described below.**
 
@@ -346,13 +346,13 @@ Throughout the ECHO project, my key contributions were design ideation, prototyp
 
 ---
 
-## 8. Final Reflection
+## 9. Final Reflection
 
 ECHO developed through repeated cycles of observation, prototyping, testing and refinement. The initial idea focused on helping students encounter hidden campus history. User testing changed the physical form from a larger pod to a small book, showed that discovery should come before contribution, and highlighted the need for choices in media, time and privacy. The Social Garden then made the social side of ECHO visible: every contribution becomes a trace that can be revisited and connected to others.
 
 The later testing supported the Minecraft-style Garden while surfacing concrete needs around navigation, map clarity, stability, accessibility and social participation. The Arduino-based proximity interaction brings the physical book closer to the digital experience by opening the book when someone approaches. ECHO is now a connected concept with a working physical interaction and an evolving digital prototype. The next step is to continue testing the Social Garden, improve the remaining interface issues and evaluate how ECHO could become an approachable, respectful part of everyday campus life.
 
-## 9. References
+## 10. References
 
 Allen, K.-A., Slaten, C. D., Arslan, G., Roffey, S., Craig, H., & Vella-Brodrick, D. A. (2021). School belonging: The importance of student and teacher relationships. In M. L. Kern & M. L. Wehmeyer (Eds.), *The Palgrave handbook of positive education* (pp. 525–550). Palgrave Macmillan. https://doi.org/10.1007/978-3-030-64537-3_21
 

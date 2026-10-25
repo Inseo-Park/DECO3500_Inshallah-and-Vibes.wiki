@@ -50,6 +50,8 @@ Some cross-location features—such as live user presence, chat and a fully conn
 
 UQ has a rich history, but many stories behind its places, people and events go unnoticed in everyday campus life. Our interviews suggested that students can be curious about campus heritage but may not have the time, context or accessible format needed to explore it. New and international students may also be learning how to navigate campus and find a sense of belonging.
 
+Secondary research supports this problem space. Belonging is linked to student wellbeing and engagement (Allen et al., 2021), and learning the history of a place can strengthen cultural identity and attachment to it (Chan et al., 2024). Campus history is also often invisible to students, and research suggests it should be told through multiple voices rather than one official story (Peace & Shearer, 2017), ideally through the places people already move through (Fagence, 2017).
+
 Students already have familiar places where they study, relax or spend time between classes. Instead of asking them to attend a separate event or complete a long resource, ECHO brings stories into those existing routines. It connects three things: **the place where a story belongs, the people who contribute to it, and the students who discover it later.**
 
 ![ECHO physical concept](https://raw.githubusercontent.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/main/docs/process/week-09/images/screenshot-2026-09-20-125346.png)
@@ -285,3 +287,15 @@ Throughout the ECHO project, my key contributions were design ideation, prototyp
 ECHO developed through repeated cycles of observation, prototyping, testing and refinement. The initial idea focused on helping students encounter hidden campus history. User testing changed the physical form from a larger pod to a small book, showed that discovery should come before contribution, and highlighted the need for choices in media, time and privacy. The Social Garden then made the social side of ECHO visible: every contribution becomes a trace that can be revisited and connected to others.
 
 The later testing supported the Minecraft-style Garden while surfacing concrete needs around navigation, map clarity, stability, accessibility and social participation. The Arduino-based proximity interaction brings the physical book closer to the digital experience by opening the book when someone approaches. ECHO is now a connected concept with a working physical interaction and an evolving digital prototype. The next step is to continue testing the Social Garden, improve the remaining interface issues and evaluate how ECHO could become an approachable, respectful part of everyday campus life.
+
+## 9. References
+
+Allen, K.-A., Slaten, C. D., Arslan, G., Roffey, S., Craig, H., & Vella-Brodrick, D. A. (2021). School belonging: The importance of student and teacher relationships. In M. L. Kern & M. L. Wehmeyer (Eds.), *The Palgrave handbook of positive education* (pp. 525–550). Palgrave Macmillan. https://doi.org/10.1007/978-3-030-64537-3_21
+
+Chan, S. H. G., Lee, W. H. H., Tang, B. M., & Chen, Z. (2024). Legacy of culture heritage building revitalization: Place attachment and culture identity. *Frontiers in Psychology, 14*, 1314223. https://doi.org/10.3389/fpsyg.2023.1314223
+
+Fagence, M. (2017). A heritage 'trailscape': Tracking the exploits of historical figures – an Australian case study. *Journal of Heritage Tourism, 12*(5), 452–462. https://doi.org/10.1080/1743873X.2016.1242593
+
+Fulford, A., & Mahon, Á. (2025). The university as sanctuary: Home and unhomeliness. *Journal of Philosophy of Education, 59*(1), 43–58. https://doi.org/10.1093/jopedu/qhae037
+
+Peace, R., & Shearer, F. (2017). Puke Ahu: Articulating a place-based, university campus identity. *Kōtuitui: New Zealand Journal of Social Sciences Online, 12*(1), 83–94. https://doi.org/10.1080/1177083X.2016.1261909

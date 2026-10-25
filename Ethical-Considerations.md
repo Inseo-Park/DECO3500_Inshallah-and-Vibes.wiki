@@ -6,15 +6,16 @@ This page evaluates the ethical risks, responsibilities and possible social impl
 
 ECHO combines:
 
-- A small physical installation integrated into familiar campus locations.
-- A touchscreen interface.
-- Audio, video, text and visual storytelling.
-- Historical stories connected to UQ.
-- Memories and experiences contributed by students and community members.
-- An optional opportunity to leave an “Echo” for another person to discover later.
-- A proximity sensor and lighting system intended to signal that the installation is interactive.
+- A small book-shaped physical prototype positioned beside familiar campus seating.
+- A touchscreen interface revealed when the book opens through proximity-triggered movement.
+- **Discover UQ**, where curated historical stories and student-created threads are organised by theme.
+- **UQ Social Garden**, a Minecraft-inspired campus world where anonymous user trees and their contributions are visible.
+- Text, audio, video, comments, likes and optional user contributions.
+- Intended social functions such as other-user trees, live presence, notifications and chat, which require clear privacy and moderation rules before public deployment.
 
 The purpose of this page is not to claim that ECHO is automatically ethical because it is designed to support belonging. Instead, it identifies where the experience could create harm, exclusion, discomfort or unintended consequences, and explains how the design team intends to respond.
+
+**Scope note:** The proximity-triggered book-opening interaction has been prototyped. The broader seven-location network and some Social Garden functions—particularly live presence, messaging, group interaction, notifications and public moderation—are still evolving. Risks are assessed for both the current prototype and the intended future service, and safeguards are labelled as requirements where they are not yet implemented.
 
 This assessment uses the **Ethical Disclaimer** approach from [Ethics for Designers](https://www.ethicsfordesigners.com/ethical-disclaimer). The method encourages designers to:
 
@@ -31,18 +32,18 @@ The Ethical Disclaimer is treated as a living document because the risks may cha
 
 ## 2. Current Design Context
 
-Students may spend time at familiar campus locations while studying, waiting, relaxing or moving between activities. Although students may be interested in UQ’s history and the experiences of other students, they may not actively seek out historical information through formal exhibitions or scheduled activities.
+Students may spend time at familiar campus locations while studying, waiting, relaxing or moving between activities. Although students may be interested in UQ’s history and the experiences of other students, they may not actively seek out historical information through formal exhibitions or scheduled activities. Research on belonging and campus placemaking offers relevant context, but ECHO’s own small-sample evaluations remain the evidence for this prototype’s design decisions.
 
-ECHO responds to this opportunity through a low-pressure, place-based interaction. A student can approach the installation, listen to or view a story, reflect on the content and optionally leave something for another person.
+ECHO responds through a low-pressure, place-based interaction. The current physical prototype uses proximity sensing to trigger the book-opening mechanism and reveal the touchscreen. The sensor is intended to detect proximity only, not identify, photograph, record or track individuals. Users then choose whether to explore Discover UQ, enter the Social Garden, read or play content, or contribute.
 
-The proposed future installation includes:
+The current system and intended wider experience include:
 
-- A proximity sensor that detects when someone approaches.
-- Automatic lighting to communicate that the installation is active and interactive.
-- An opening or unfolding physical mechanism to reveal the screen and create a sense of discovery.
+- A book-shaped physical prototype with a proximity-triggered opening mechanism.
 - A touchscreen for selecting, reading, watching and listening.
-- An Arduino or ESP32-based control system.
-- A collection of curated historical content and user-contributed Echoes.
+- Discover UQ themes and threaded stories, with user-created comments and media contributions.
+- A Social Garden with anonymous IDs, user trees, saved threads and activity notifications.
+- Proposed live presence, chat and group interactions that need privacy-by-design and moderation requirements before deployment.
+- Curated historical content alongside student and community contributions.
 
 Because ECHO is placed in a public university environment, its ethical implications extend beyond the person directly using the screen. The installation may affect people who are nearby, people whose stories are represented, staff responsible for the site, and future users who encounter content left by others.
 
@@ -120,7 +121,7 @@ The prototype will prioritise written contributions on physical or digital Echo 
 
 #### Potential risk
 
-Automatic lighting, movement and opening mechanisms may surprise users or make them feel watched. Users may believe that approaching the installation automatically starts recording or tracking them.
+The book’s proximity-triggered opening mechanism may surprise users or make them feel watched. Users may believe that approaching the installation automatically starts recording or tracking them.
 
 The design could also pressure people to interact if the lighting, sound or animation is too intense.
 
@@ -132,12 +133,12 @@ The design could also pressure people to interact if the lighting, sound or anim
 - Make all participation optional.
 - Provide visible exit, back and cancel controls.
 - Allow users to stop audio, video or interaction immediately.
-- Avoid loud sounds, sudden movement or bright lighting that could startle people.
+- Use a slow, predictable opening movement and avoid sounds or other cues that could startle people.
 - Make it clear when the system is active and when it is not collecting input.
 
 #### Intended safeguard
 
-The proximity sensor will activate a subtle light and opening sequence. It will not automatically record, photograph or identify the person approaching. Touchscreen interaction will begin only after the user chooses to continue.
+The proximity sensor triggers the book-opening mechanism only. It will not automatically record, photograph or identify the person approaching. Touchscreen interaction and any contribution capture begin only after the user chooses to continue.
 
 ---
 
@@ -217,9 +218,9 @@ The experience will offer different levels of depth and allow users to choose ho
 
 #### Potential risk
 
-A touchscreen, audio-based experience and moving physical installation may exclude users with visual, hearing, motor, cognitive or sensory access needs. A small or enclosed installation may also be difficult to approach for wheelchair users or people using mobility aids.
+A touchscreen, audio/video experience and moving physical installation may exclude users with visual, hearing, motor, cognitive or sensory access needs. The Social Garden’s visual map may also make location or status information difficult to distinguish if it relies on colour alone. A small installation may be difficult to approach for wheelchair users or people using mobility aids.
 
-Automatic movement, flashing lights or sound may be uncomfortable for some users.
+Automatic movement or sound may be uncomfortable for some users. The interface should follow relevant principles in [WCAG 2.2](https://www.w3.org/TR/wcag/), including text alternatives, captions, contrast and operable controls.
 
 #### Design responsibilities
 
@@ -262,7 +263,7 @@ The automatic opening mechanism, moving parts, electrical components, exposed wi
 
 #### Intended safeguard
 
-The future build will use a protected enclosure, a low-speed servo or geared motor, covered wiring and a controlled opening sequence. The installation will be tested first in a supervised environment before any public deployment.
+The current prototype demonstrates sensor-triggered opening, but that does not by itself establish that a full-scale public device is safe. Any future build needs a protected enclosure, controlled movement, covered wiring, a manual stop/override, stability testing and supervised evaluation before public deployment.
 
 ---
 
@@ -340,11 +341,13 @@ The team will maintain a simple content and rights register for images, audio, v
 
 #### Potential risk
 
-A future connected installation could collect unnecessary data, fail to protect stored contributions or stop working in ways that confuse users. Poor maintenance may also create safety, accessibility or trust issues.
+A future connected installation could collect unnecessary data, expose user contributions or presence, fail to protect saved threads and activity notifications, or stop working in ways that confuse users. Live avatars, chat, group interactions and notifications create extra risks: users need to understand what activity is public, whether someone is online, how long a contribution stays available and how to switch off presence. Poor maintenance may also create safety, accessibility or trust issues.
 
 #### Design responsibilities
 
 - Minimise data collection and avoid unnecessary user tracking.
+- Make live presence, messaging and notification preferences clear and user-controlled; do not infer or expose precise location from the current ECHO site.
+- Explain what is visible on a public tree, including contributions, saved threads and activity, and give users a way to manage visibility where feasible.
 - Use secure storage and restricted administrative access.
 - Define retention and deletion periods.
 - Provide a clear way to report technical problems.
@@ -439,9 +442,16 @@ The final working prototype will be evaluated not only by whether the technology
 
 ---
 
-## 10. Framework Reference
+## 10. Research and Framework References
 
-- [Ethics for Designers — Ethical Disclaimer](https://www.ethicsfordesigners.com/ethical-disclaimer)
-- [Ethics for Designers — Ethical Contract](https://www.ethicsfordesigners.com/ethical-contract)
+These sources inform the ethical review. They are guidance for design decisions, not a claim that ECHO has already met every recommendation.
 
-The Ethical Disclaimer method describes ethics as a living document that should be revisited as a design becomes more concrete. This page is intended to be updated after further physical prototyping, user testing, content review and stakeholder feedback.
+- [Ethics for Designers — Ethical Disclaimer](https://www.ethicsfordesigners.com/ethical-disclaimer) — the living-document framework used to structure this assessment.
+- [World Wide Web Consortium (W3C). Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/wcag/) (2024) — guidance on text alternatives, captions, colour contrast and operable interfaces.
+- [AIATSIS — Code of Ethics for Aboriginal and Torres Strait Islander Research](https://aiatsis.gov.au/research/ethical-research) (2020) — principles of meaningful engagement, reciprocity and responsible research with and about Aboriginal and Torres Strait Islander peoples and collections.
+- [Creative Workplaces — Practical ways to protect Indigenous Cultural and Intellectual Property (ICIP)](https://creativeworkplaces.gov.au/first-nations-relations/indigenous-cultural-and-intellectual-property-icip/practical-ways-protect) — guidance on community-defined protocols for cultural knowledge, stories and creative works.
+- Weld, G. C., Leibmann, L., Zhang, A. X., & Althoff, T. (2025). [Perceptions of Moderators as a Large-Scale Measure of Online Community Governance](https://doi.org/10.1145/3757644). *Proceedings of the ACM on Human-Computer Interaction, 9*(7). Relevant to the fact that moderation and governance need to fit the specific community.
+- Frith, J., & Richter, J. (2021). [Building participatory counternarratives: Pedagogical interventions through digital placemaking](https://doi.org/10.1177/1354856521991956). *Convergence, 27*(3), 696–710. Relevant to representing place histories through multiple voices rather than relying on a single official narrative.
+- Dias-Broens, A. S., Meeuwisse, M., & Severiens, S. (2024). [The definition and measurement of sense of belonging in higher education](https://doi.org/10.1016/j.edurev.2024.100622). *Educational Research Review, 45*, 100622. Helps frame belonging as a complex outcome that should be evaluated rather than assumed.
+
+The Ethical Disclaimer method treats ethics as a living document that should be revisited as the design becomes more concrete. This page should be updated after further physical prototyping, Social Garden testing, content review and stakeholder feedback.

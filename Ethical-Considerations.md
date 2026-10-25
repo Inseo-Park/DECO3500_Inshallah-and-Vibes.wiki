@@ -383,6 +383,21 @@ As more students post stories and plant trees in the Social Garden, popular post
 
 ---
 
+### Tradeshow Feedback
+Source: https://miro.com/app/board/uXjVEYroT98=/?share_link_id=633908794100
+
+![Related Feedback 1](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/Tradeshow%20Feedback/Team%2016.jpg)
+
+![Related Feedback 2](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/Tradeshow%20Feedback/Team%2017.jpg)
+
+![Related Feedback 3](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/Tradeshow%20Feedback/Team%2018.jpg)
+
+![Related Feedback 4](https://github.com/Inseo-Park/DECO3500_Inshallah-and-Vibes/blob/main/docs/exhibition/Tradeshow%20Feedback/Team%2020.jpg)
+
+*Images of our team's tradeshow feedback from other teams on Miro board*
+
+---
+
 ## 6. Ethical Commitments
 
 Based on the risks identified above, the design team commits to the following principles:
